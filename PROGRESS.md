@@ -7,7 +7,7 @@ Last update: 2026-12-21.
 |---|---|---|---|
 | 0 | Read both papers; source summaries | **Done** (full text of both papers) | `papers/*/SUMMARY.md` |
 | 1 | Mathematical synthesis; research gap | **Done** (key finding: inner twist collapses to ordinary cyclic codes) | `audit/phase_reports/phase_0_1_2_report.md`, `mathematics/algebraic_framework.md` |
-| 2 | Novelty and literature audit; GO/NO-GO | **Partly done** (first pass, 9 queries; NO-GO for pilot; conditional GO for outer twist) | `literature/*` |
+| 2 | Novelty and literature audit; GO/NO-GO | **Partly done** (first pass, 7 logged queries; NO-GO for pilot; conditional GO for outer twist) | `literature/*` |
 | 3 | Algebraic framework; verify automorphism, skew multiplication, quotient, ideal conditions | **Partly done** (pilot verified; general theorems proven for inner twists; outer twists open) | `mathematics/`, `computations/python/`, `results/pilot/` |
 | 4 | Small classical code examples: dimension, invariance, Gray image, duality | **Not started** (pilot only covers ring/ideal/dual transfer; no Gray image) | — |
 | 5 | Rigorous theorems and proofs | **Partly done** (Lemma C, Theorem R, Prop O) | `mathematics/proofs/` |

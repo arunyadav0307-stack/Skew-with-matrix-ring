@@ -19,6 +19,6 @@ Each claim used or made in the project, its source, and what supports it. Eviden
 | 13 | Joshi et al. Thm 14: φ(C) is F_27-linear | Joshi et al. | None | — | AUDIT ISSUE A2 |
 | 14 | "First quantum-code construction from matrix rings" | Joshi et al. | None (partial search) | `literature/search_log.md` | UNVERIFIED |
 | 15 | Joshi et al. defect values δ = 0,2,4 | Joshi et al. | Comp (arithmetic on listed parameters) | `papers/paper2.../SUMMARY.md §5` | Arithmetic consistent |
-| 16 | Literature: no prior skew/outer-twisted codes over M_m(A_k) | this project | Search only (9 queries) | `literature/novelty_audit.md` | NOT ESTABLISHED |
+| 16 | Literature: no prior skew/outer-twisted codes over M_m(A_k) | this project | Search only (7 logged queries) | `literature/novelty_audit.md` | NOT ESTABLISHED |
 | 17 | Euclidean-dual transfer ψ'(C^⊥) = ψ(C)^⊥ | this project | Proof (Theorem R(e)) + Comp | `pilot_results.json` P7 | Verified |
 | 18 | Hermitian dual transfer | this project | None | — | OPEN (OQ2) |

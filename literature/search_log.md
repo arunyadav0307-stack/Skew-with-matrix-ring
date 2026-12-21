@@ -1,7 +1,7 @@
 # Literature search log
 
 Date of searches: 2026-12-21 (sandbox). Tool: `web_search` (depth 1–2). Each query, what it returned, and what was kept.
-**Limitation:** this is a first-pass search (about 9 queries). It is NOT exhaustive. Databases such as MathSciNet, zbMATH, Scopus/WoS and Google Scholar were not queried directly (no access from the sandbox beyond general web search). A complete search is an open task (see `audit/unresolved_issues.md`).
+**Limitation:** this is a first-pass search (about 7 logged queries). It is NOT exhaustive. Databases such as MathSciNet, zbMATH, Scopus/WoS and Google Scholar were not queried directly (no access from the sandbox beyond general web search). A complete search is an open task (see `audit/unresolved_issues.md`).
 
 | # | Query | Kept results (see `literature/verified_references.bib`) |
 |---|---|---|

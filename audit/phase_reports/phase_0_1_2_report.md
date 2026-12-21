@@ -14,7 +14,7 @@ Date: 2026-12-21. Branch: `arena/6d297603-skew-with-matrix-ring`.
 - Outer twists (Ad(P)∘τ_c) escape this collapse (Prop O). This is the proposed alternative direction C1.
 
 ## Phase 2 — novelty audit
-- 9 web queries (see `literature/search_log.md`); comparison table in `literature/comparison_table.csv` (11 rows; 6 read or partly read, rest metadata only).
+- 7 logged web queries (see `literature/search_log.md`); comparison table in `literature/comparison_table.csv` (11 rows; 6 read or partly read, rest metadata only).
 - Classification and GO/NO-GO: `literature/novelty_audit.md`. Decision: **NO-GO for the pilot; conditional GO for the outer-twist direction**, pending a complete literature search and a computational test (C2).
 - Source-paper issues A2–A4 (Gray-map F_27-linearity; reversed-product dual containment; quantum distance reported as classical distance) are recorded for Phase 11 but could already undermine Paper 2's quantum-table claims. They need to be checked in Phases 4–7.
 

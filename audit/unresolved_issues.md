@@ -19,7 +19,7 @@ Severity: **H** = affects a claim or a publication decision; **M** = affects com
 |---|---|---|---|
 | P1 | H | The prompt requests a **new GitHub repository**. This session is bound to branch `arena/6d297603-skew-with-matrix-ring`, and work must stay on that branch. The research record is therefore kept in **this repository on the current branch**. A new repository can be created only by the user or with explicit approval. | Reported to user. |
 | P2 | H | The pilot as specified (inner Ad(P), λ=1, n=2) is **equivalent to ordinary cyclic codes over M_3(A_k)** (Theorem R). Its novelty is nil. | Recorded as NO-GO in `literature/novelty_audit.md`. User decision needed on the alternative direction (C1). |
-| P3 | H | Literature search is first-pass only (9 queries, web search only). No zbMATH/MathSciNet access. | OPEN — see `literature/search_log.md`. |
+| P3 | H | Literature search is first-pass only (7 logged queries, web search only). No zbMATH/MathSciNet access. | OPEN — see `literature/search_log.md`. |
 | P4 | M | Magma and SageMath are not installed; all computations use Python (numpy, exact integer arithmetic mod p). Magma/Sage scripts have **not** been written yet. | OPEN (Phase 8). |
 | P5 | M | Hermitian version of the reduction (Theorem R for order-2 Θ) not done. | OPEN (OQ2). |
 | P6 | M | The Skolem–Noether-type claim Aut(M_m(A)) = Inn ⋊ Aut(A) for local A is used only as context and is **not** established in this repo; needs a textbook reference. | OPEN. |
