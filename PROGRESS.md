@@ -10,13 +10,19 @@ Last update: 2026-12-21.
 | 2 | Novelty and literature audit; GO/NO-GO | **Partly done** (first pass, 7 logged queries; NO-GO for pilot; conditional GO for outer twist) | `literature/*` |
 | 3 | Algebraic framework; verify automorphism, skew multiplication, quotient, ideal conditions | **Partly done** (pilot verified; general theorems proven for inner twists; outer twists open) | `mathematics/`, `computations/python/`, `results/pilot/` |
 | 4 | Small classical code examples: dimension, invariance, Gray image, duality | **Not started** (pilot only covers ring/ideal/dual transfer; no Gray image) | — |
-| 5 | Rigorous theorems and proofs | **Partly done** (Lemma C, Theorem R, Prop O) | `mathematics/proofs/` |
+| 5 | Rigorous theorems and proofs | **Partly done** (Lemma C, Theorem R, Prop O, Theorem O1 + Cor. O2 + structure of R) | `mathematics/proofs/` |
 | 6 | Dual-containing / self-orthogonal codes; CSS | **Not started** | — |
 | 7 | Exact quantum parameters and distances; first tables | **Not started** | — |
 | 8 | Independent computational verification; re-run; edge cases | **Partly done** (unit tests; re-run of pilot; no Magma/Sage) | `computations/tests/` |
 | 9 | Compare with code tables and known constructions | **Not started** | — |
 | 10 | Manuscript outline and draft | **Not started** (by design; the prompt says not before construction) | — |
 | 11 | Independent mathematical audit | **Preliminary** (issues A1–A8 recorded) | `audit/unresolved_issues.md` |
+
+## Session 2 (2026-12-21, autonomous run)
+- Outer-twist direction, n even, c^n=1: S[x;Θ]/(x^n−1) ≅ M_3(R), R = A_k[z;τ_c]/(z^n−1) (Theorem O1, proved; 7 exact cases pass; negative control fails as expected). Codes = left R-submodules of R^3.
+- For n=2, p odd: R has J(R)=uR, R/J ≅ F_p×F_p, so R is not a chain ring; noncommutative for k≥2.
+- Novelty of this combined object: NOT established (category B/C in novelty_audit.md addendum).
+- NOT done in session 2: distances, Gray maps, quantum codes, Euclidean/Hermitian duals for outer-twisted codes, Magma/Sage, complete literature search, manuscript (deliberately deferred: no construction with established novelty yet), new GitHub repository (needs authorization).
 
 ## Decisions pending with the user
 1. Repository: the work stays on this branch (the session is bound to it). Creating a separate GitHub repository needs the user's approval.

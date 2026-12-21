@@ -2,6 +2,16 @@
 
 All notable research-record changes, newest first. Earlier phase history is preserved; nothing is deleted.
 
+## [phase-5-outer-twist] — 2026-12-21 (session 2)
+### Added
+- `mathematics/proofs/outer_twist_reduction.md` (Theorem O1, Corollary O2, Lemma R-structure).
+- `computations/python/outer_twist_reduction.py`, output `results/outer_twist/outer_twist_reduction.json` (7 cases, all checks pass; negative control).
+- Literature addendum: 2 more search queries (`literature/search_log.md`), novelty addendum (`literature/novelty_audit.md`).
+
+### Key results
+- Theorem O1: for n even and c^n = 1, S[x;Θ]/(x^n−1) ≅ M_3(A_k[z;τ_c]/(z^n−1)).
+- For n=2, p odd: R = A_k[z;τ]/(z²−1) is semilocal, not local, J(R)=uR, noncommutative for k≥2.
+
 ## [phase-3-pilot] — 2026-12-21
 ### Added
 - `computations/python/fp_linalg.py`, `matrix_ring.py`, `pilot_skew_matrix_ring.py`, `paper1_example_check.py`, `outer_twist_probe.py`, `computations/tests/test_pilot.py`.
