@@ -1,0 +1,45 @@
+{
+  "description": "outer twist Ad(P) o tau_c, tau_c(u)=c*u",
+  "cases": [
+    {
+      "p": 3,
+      "k": 2,
+      "c": 2,
+      "Q1_theta_multiplicative_on_samples": true,
+      "Q1_theta_involution_on_samples": true,
+      "Q1_order_of_Theta_on_samples": 2,
+      "Q2_theta_trivial_on_centre": false,
+      "Q2_conclusion": "Theta acts nontrivially on Z(S)=A_k*I, hence Theta is NOT inner (inner automorphisms fix the centre pointwise)"
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 4,
+      "Q1_theta_multiplicative_on_samples": true,
+      "Q1_theta_involution_on_samples": true,
+      "Q1_order_of_Theta_on_samples": 2,
+      "Q2_theta_trivial_on_centre": false,
+      "Q2_conclusion": "Theta acts nontrivially on Z(S)=A_k*I, hence Theta is NOT inner (inner automorphisms fix the centre pointwise)"
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 2,
+      "Q1_theta_multiplicative_on_samples": true,
+      "Q1_theta_involution_on_samples": true,
+      "Q1_order_of_Theta_on_samples": 2,
+      "Q2_theta_trivial_on_centre": false,
+      "Q2_conclusion": "Theta acts nontrivially on Z(S)=A_k*I, hence Theta is NOT inner (inner automorphisms fix the centre pointwise)"
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "c": 6,
+      "Q1_theta_multiplicative_on_samples": true,
+      "Q1_theta_involution_on_samples": true,
+      "Q1_order_of_Theta_on_samples": 2,
+      "Q2_theta_trivial_on_centre": false,
+      "Q2_conclusion": "Theta acts nontrivially on Z(S)=A_k*I, hence Theta is NOT inner (inner automorphisms fix the centre pointwise)"
+    }
+  ]
+}

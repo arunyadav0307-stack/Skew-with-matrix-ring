@@ -1,0 +1,537 @@
+{
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+    "date_utc": "2026-12-21",
+    "Theta": "Ad(P), P = diag(1,-1,1), P^2 = I",
+    "ring": "S = M_3(F_p[u]/(u^k))"
+  },
+  "checks": {},
+  "cases": [
+    {
+      "p": 3,
+      "k": 1,
+      "n": 2,
+      "seed": 7,
+      "P1_theta_multiplicative": true,
+      "P1_theta_additive": true,
+      "P1_theta_involution": true,
+      "P1_P_squared_is_identity": true,
+      "P2_dim_fixed_subring": 5,
+      "P2_expected_5k": 5,
+      "P3_dim_centre": 1,
+      "P3_expected_k": 1,
+      "P4_x^n_minus_1_central_lambda1": true,
+      "P4_free_ring_central_check_x^n_minus_1": true,
+      "P4_free_ring_central_check_x^n_minus_P_fails": true,
+      "P4_P_fixed_by_Theta": true,
+      "P4_x^n_minus_P_NOT_central_witness_found": true,
+      "P4_witness_a_vec": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "P5_psi_ring_homomorphism_random": true,
+      "P5_psi_bijective_on_random": true,
+      "P5_psi_z_equals_P_inverse_x_commutes_with_S": true,
+      "codes": [
+        {
+          "trial": 0,
+          "dim_skew_left_ideal_over_F_p": 6,
+          "dim_ordinary_left_ideal_over_F_p": 6,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 1,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 2,
+          "dim_skew_left_ideal_over_F_p": 6,
+          "dim_ordinary_left_ideal_over_F_p": 6,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 3,
+          "dim_skew_left_ideal_over_F_p": 3,
+          "dim_ordinary_left_ideal_over_F_p": 3,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        }
+      ],
+      "min_weight_details": [
+        {
+          "trial": 0,
+          "sampled_weight_min": 1,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 1,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 2,
+          "sampled_weight_min": 1,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 3,
+          "sampled_weight_min": 0,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "k": 1,
+      "n": 2,
+      "seed": 7,
+      "P1_theta_multiplicative": true,
+      "P1_theta_additive": true,
+      "P1_theta_involution": true,
+      "P1_P_squared_is_identity": true,
+      "P2_dim_fixed_subring": 5,
+      "P2_expected_5k": 5,
+      "P3_dim_centre": 1,
+      "P3_expected_k": 1,
+      "P4_x^n_minus_1_central_lambda1": true,
+      "P4_free_ring_central_check_x^n_minus_1": true,
+      "P4_free_ring_central_check_x^n_minus_P_fails": true,
+      "P4_P_fixed_by_Theta": true,
+      "P4_x^n_minus_P_NOT_central_witness_found": true,
+      "P4_witness_a_vec": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "P5_psi_ring_homomorphism_random": true,
+      "P5_psi_bijective_on_random": true,
+      "P5_psi_z_equals_P_inverse_x_commutes_with_S": true,
+      "codes": [
+        {
+          "trial": 0,
+          "dim_skew_left_ideal_over_F_p": 6,
+          "dim_ordinary_left_ideal_over_F_p": 6,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 1,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 2,
+          "dim_skew_left_ideal_over_F_p": 6,
+          "dim_ordinary_left_ideal_over_F_p": 6,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 3,
+          "dim_skew_left_ideal_over_F_p": 6,
+          "dim_ordinary_left_ideal_over_F_p": 6,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        }
+      ],
+      "min_weight_details": [
+        {
+          "trial": 0,
+          "sampled_weight_min": 1,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 1,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 2,
+          "sampled_weight_min": 1,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 3,
+          "sampled_weight_min": 1,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "n": 2,
+      "seed": 7,
+      "P1_theta_multiplicative": true,
+      "P1_theta_additive": true,
+      "P1_theta_involution": true,
+      "P1_P_squared_is_identity": true,
+      "P2_dim_fixed_subring": 10,
+      "P2_expected_5k": 10,
+      "P3_dim_centre": 2,
+      "P3_expected_k": 2,
+      "P4_x^n_minus_1_central_lambda1": true,
+      "P4_free_ring_central_check_x^n_minus_1": true,
+      "P4_free_ring_central_check_x^n_minus_P_fails": true,
+      "P4_P_fixed_by_Theta": true,
+      "P4_x^n_minus_P_NOT_central_witness_found": true,
+      "P4_witness_a_vec": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        1,
+        0,
+        2,
+        2,
+        1,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "P5_psi_ring_homomorphism_random": true,
+      "P5_psi_bijective_on_random": true,
+      "P5_psi_z_equals_P_inverse_x_commutes_with_S": true,
+      "codes": [
+        {
+          "trial": 0,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 1,
+          "dim_skew_left_ideal_over_F_p": 24,
+          "dim_ordinary_left_ideal_over_F_p": 24,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 2,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 3,
+          "dim_skew_left_ideal_over_F_p": 15,
+          "dim_ordinary_left_ideal_over_F_p": 15,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        }
+      ],
+      "min_weight_details": [
+        {
+          "trial": 0,
+          "sampled_weight_min": 1,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 1,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 2,
+          "sampled_weight_min": 1,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 3,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "k": 1,
+      "n": 4,
+      "seed": 7,
+      "P1_theta_multiplicative": true,
+      "P1_theta_additive": true,
+      "P1_theta_involution": true,
+      "P1_P_squared_is_identity": true,
+      "P2_dim_fixed_subring": 5,
+      "P2_expected_5k": 5,
+      "P3_dim_centre": 1,
+      "P3_expected_k": 1,
+      "P4_x^n_minus_1_central_lambda1": true,
+      "P4_free_ring_central_check_x^n_minus_1": true,
+      "P4_free_ring_central_check_x^n_minus_P_fails": true,
+      "P4_P_fixed_by_Theta": true,
+      "P4_x^n_minus_P_NOT_central_witness_found": true,
+      "P4_witness_a_vec": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "P5_psi_ring_homomorphism_random": true,
+      "P5_psi_bijective_on_random": true,
+      "P5_psi_z_equals_P_inverse_x_commutes_with_S": true,
+      "codes": [
+        {
+          "trial": 0,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 1,
+          "dim_skew_left_ideal_over_F_p": 24,
+          "dim_ordinary_left_ideal_over_F_p": 24,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 2,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 3,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        }
+      ],
+      "min_weight_details": [
+        {
+          "trial": 0,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 4,
+          "proper_ideal": true
+        },
+        {
+          "trial": 1,
+          "sampled_weight_min": 3,
+          "sampled_weight_max": 4,
+          "proper_ideal": true
+        },
+        {
+          "trial": 2,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 4,
+          "proper_ideal": true
+        },
+        {
+          "trial": 3,
+          "sampled_weight_min": 3,
+          "sampled_weight_max": 4,
+          "proper_ideal": true
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "n": 2,
+      "seed": 7,
+      "P1_theta_multiplicative": true,
+      "P1_theta_additive": true,
+      "P1_theta_involution": true,
+      "P1_P_squared_is_identity": true,
+      "P2_dim_fixed_subring": 10,
+      "P2_expected_5k": 10,
+      "P3_dim_centre": 2,
+      "P3_expected_k": 2,
+      "P4_x^n_minus_1_central_lambda1": true,
+      "P4_free_ring_central_check_x^n_minus_1": true,
+      "P4_free_ring_central_check_x^n_minus_P_fails": true,
+      "P4_P_fixed_by_Theta": true,
+      "P4_x^n_minus_P_NOT_central_witness_found": true,
+      "P4_witness_a_vec": [
+        4,
+        2,
+        2,
+        2,
+        3,
+        2,
+        4,
+        3,
+        2,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "P5_psi_ring_homomorphism_random": true,
+      "P5_psi_bijective_on_random": true,
+      "P5_psi_z_equals_P_inverse_x_commutes_with_S": true,
+      "codes": [
+        {
+          "trial": 0,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 1,
+          "dim_skew_left_ideal_over_F_p": 24,
+          "dim_ordinary_left_ideal_over_F_p": 24,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 2,
+          "dim_skew_left_ideal_over_F_p": 12,
+          "dim_ordinary_left_ideal_over_F_p": 12,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        },
+        {
+          "trial": 3,
+          "dim_skew_left_ideal_over_F_p": 18,
+          "dim_ordinary_left_ideal_over_F_p": 18,
+          "P6_psi_maps_ideal_onto_ideal": true,
+          "P7_dual_transfer_ok": true,
+          "P7_dim_C_plus_dual_equals_9kn": true,
+          "proper_left_ideal": true,
+          "P8_weights_preserved_300_samples": true
+        }
+      ],
+      "min_weight_details": [
+        {
+          "trial": 0,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 1,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 2,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        },
+        {
+          "trial": 3,
+          "sampled_weight_min": 2,
+          "sampled_weight_max": 2,
+          "proper_ideal": true
+        }
+      ]
+    }
+  ],
+  "runtime_seconds": 0.71
+}
