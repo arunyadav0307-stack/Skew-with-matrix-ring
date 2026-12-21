@@ -1,0 +1,28 @@
+# Unresolved issues (living document)
+
+Severity: **H** = affects a claim or a publication decision; **M** = affects completeness; **L** = housekeeping.
+
+## Source-paper audit points (Phase 0/11 preview)
+| ID | Sev | Source | Issue | Status |
+|---|---|---|---|---|
+| A1 | M | Jitman et al. Prop 2.2 (arXiv 1008.0327) | Centrality criterion stated as "λ fixed by Θ"; the proof uses λt = tλ implicitly. Correct for non-commutative S: λ ∈ Z(S) (Lemma C). Harmless for their commutative R. | Corrected in `mathematics/algebraic_framework.md §3`; counterexample computed. |
+| A2 | H | Joshi et al. Thm 14 | Claim "φ(C) is a linear code over F_27". F_27 is not central in S = M_3(A_k) (it does not commute with e), so F_27-linearity of the Gray image is not justified by the text. | OPEN — test by constructing φ(C) for k = 2, n = 2 and checking F_27-closure. |
+| A3 | H | Joshi et al. Remark 2, Lemma 1, Thm 13, Thm 16 | The dual-containment conditions are proven for the reversed product ⟨a,b⟩_R = Σ a_i b_{n−1−i}. Lemma 3 (CSS input) requires Euclidean dual-containment C^⊥ ⊆ C. The index convention for ⟨·,·⟩_R on F_27^{3kn} (block vs symbol reversal) is ambiguous. | OPEN — recompute with Euclidean C^⊥ ⊆ C for the Table-4 codes. |
+| A4 | M | Joshi et al. Thm 16, Tables 4 | Quantum distance reported as d_H (classical minimum distance). CSS gives d_q = min wt(C∖C^⊥) ≥ d(C) only. | OPEN — exact d_q via MacWilliams for small cases (Phase 7). |
+| A5 | M | Joshi et al. Tables 1–4 | All classical distances from Magma; no code or data artefact provided. | OPEN — reproduce with own code (dual dimension 4 for [12,8]_27 is feasible). |
+| A6 | M | Joshi et al. Intro | Novelty claim "first study … quantum codes from such matrix rings". Not verified (search incomplete). | OPEN — complete literature search. |
+| A7 | L | Joshi et al. Thm 3 | Submodule classification of S-modules via case analysis; sub-cases sketched. | OPEN — independent check in Phase 4. |
+| A8 | L | Joshi et al. | Reference-list date problems (e.g. "Accessed 20 Aug 2025", MinT "last accessed 13 Aug 2025") and an apparently truncated Oggier/Patel citation text. | Recorded; citations marked REFLIST until checked. |
+
+## Project-level issues
+| ID | Sev | Issue | Status |
+|---|---|---|---|
+| P1 | H | The prompt requests a **new GitHub repository**. This session is bound to branch `arena/6d297603-skew-with-matrix-ring`, and work must stay on that branch. The research record is therefore kept in **this repository on the current branch**. A new repository can be created only by the user or with explicit approval. | Reported to user. |
+| P2 | H | The pilot as specified (inner Ad(P), λ=1, n=2) is **equivalent to ordinary cyclic codes over M_3(A_k)** (Theorem R). Its novelty is nil. | Recorded as NO-GO in `literature/novelty_audit.md`. User decision needed on the alternative direction (C1). |
+| P3 | H | Literature search is first-pass only (9 queries, web search only). No zbMATH/MathSciNet access. | OPEN — see `literature/search_log.md`. |
+| P4 | M | Magma and SageMath are not installed; all computations use Python (numpy, exact integer arithmetic mod p). Magma/Sage scripts have **not** been written yet. | OPEN (Phase 8). |
+| P5 | M | Hermitian version of the reduction (Theorem R for order-2 Θ) not done. | OPEN (OQ2). |
+| P6 | M | The Skolem–Noether-type claim Aut(M_m(A)) = Inn ⋊ Aut(A) for local A is used only as context and is **not** established in this repo; needs a textbook reference. | OPEN. |
+| P7 | L | Classical code tables and quantum code tables (`tables/classical_code_table.csv`, `tables/quantum_code_table.csv`) are not yet produced because no Gray-image code has been built yet. | OPEN (Phases 4, 7). |
+| P8 | L | Manuscript (`manuscript/`) not started, deliberately (per the prompt: no manuscript before the construction is established). | By design. |
+| P9 | M | `sympy` was installed in the venv but not used; the pilot relies only on numpy int64 arithmetic. Overflow is not a risk for p ≤ 7 and small matrices, but a guard would be prudent for larger p. | Noted. |
