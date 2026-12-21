@@ -23,3 +23,11 @@ Date of searches: 2026-12-21 (sandbox). Tool: `web_search` (depth 1–2). Each q
 - "Hermitian self-dual skew codes over matrix rings"; "codes over noncommutative rings Gray map quantum" (Gursoy / Boucher-type skew codes over non-commutative alphabets).
 - Literature on Aut(M_n(A)) for local A (Skolem–Noether-type statement used in `mathematics/algebraic_framework.md`): needs a textbook/paper reference before it is cited as established.
 - Full texts of Prakash–Patel–Islam 2023 (arXiv:2305.10404), Prakash–Verma–Singh 2023 (QIP 22:200), Verma et al. 2020 (arXiv), Prakash et al. 2022 (IJTP 61:47).
+
+## Additional queries (session 2, 2026-12-21)
+| # | Query | Kept results |
+|---|---|---|
+| 8 | skew cyclic codes over matrix ring M_n(F_q[u]/(u^k)) automorphism Morita equivalence quantum codes | arXiv:2305.10404 (Prakash, Patel, Islam: F_qR-skew cyclic codes; mixed alphabets, CSS) — snippet only; Dinh et al., Discrete Math. 344(2) (2021) 112189 (skew cyclic codes over F_q[u]/<u^{k+1}-u>, quantum codes; snippet only); arXiv:1504.07831 (skew cyclic over F_q+uF_q+vF_q; Thm 4.4: n odd ⇒ equivalent to cyclic) — snippet only |
+| 9 | skew constacyclic codes over matrix rings over finite chain rings | arXiv:1008.0327 (Jitman et al.; chain-ring skew constacyclic, two-sided iff ord Θ | n and λ Θ-fixed) — snippet; Dinh, Mathematical Problems in Engineering (2016), Wiley, "Skew Constacyclic Codes over Finite Fields and Finite Chain Rings" — snippet only; arXiv:1408.5445 (circulant approach to skew-constacyclic codes) — snippet only |
+
+Findings: no search result so far treats codes over M_m(R) with R a skew-polynomial quotient over a chain ring. Matrix-ring + skew-twist combinations appear only in the sense of the untwisted Joshi et al. (2026). Still NOT exhaustive (no zbMATH/MathSciNet access).

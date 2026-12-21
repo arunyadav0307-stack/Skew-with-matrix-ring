@@ -1,0 +1,149 @@
+{
+  "description": "Theorem O1 check: S[x;Theta]/(x^n-1) -> M_3(A_k[z;tau_c]/(z^n-1))",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "cases": [
+    {
+      "p": 3,
+      "k": 1,
+      "n": 2,
+      "c": 2,
+      "T1_theta_pow_n_is_id": true,
+      "T2_x_relation_and_theta_n_fixes_coef": true,
+      "T5_phi_one_is_identity": true,
+      "T3_rank_image": 18,
+      "T3_dim_domain": 18,
+      "T3_dim_target": 18,
+      "T3_bijective": true,
+      "T4_multiplicative_random": true,
+      "T4_n_pairs": 40
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "n": 2,
+      "c": 2,
+      "T1_theta_pow_n_is_id": true,
+      "T2_x_relation_and_theta_n_fixes_coef": true,
+      "T5_phi_one_is_identity": true,
+      "T3_rank_image": 36,
+      "T3_dim_domain": 36,
+      "T3_dim_target": 36,
+      "T3_bijective": true,
+      "T4_multiplicative_random": true,
+      "T4_n_pairs": 40
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "n": 2,
+      "c": 4,
+      "T1_theta_pow_n_is_id": true,
+      "T2_x_relation_and_theta_n_fixes_coef": true,
+      "T5_phi_one_is_identity": true,
+      "T3_rank_image": 36,
+      "T3_dim_domain": 36,
+      "T3_dim_target": 36,
+      "T3_bijective": true,
+      "T4_multiplicative_random": true,
+      "T4_n_pairs": 40
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "n": 2,
+      "c": 6,
+      "T1_theta_pow_n_is_id": true,
+      "T2_x_relation_and_theta_n_fixes_coef": true,
+      "T5_phi_one_is_identity": true,
+      "T3_rank_image": 36,
+      "T3_dim_domain": 36,
+      "T3_dim_target": 36,
+      "T3_bijective": true,
+      "T4_multiplicative_random": true,
+      "T4_n_pairs": 40
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "n": 2,
+      "c": 2,
+      "T1_theta_pow_n_is_id": true,
+      "T2_x_relation_and_theta_n_fixes_coef": true,
+      "T5_phi_one_is_identity": true,
+      "T3_rank_image": 54,
+      "T3_dim_domain": 54,
+      "T3_dim_target": 54,
+      "T3_bijective": true,
+      "T4_multiplicative_random": true,
+      "T4_n_pairs": 40
+    },
+    {
+      "p": 5,
+      "k": 1,
+      "n": 4,
+      "c": 4,
+      "T1_theta_pow_n_is_id": true,
+      "T2_x_relation_and_theta_n_fixes_coef": true,
+      "T5_phi_one_is_identity": true,
+      "T3_rank_image": 36,
+      "T3_dim_domain": 36,
+      "T3_dim_target": 36,
+      "T3_bijective": true,
+      "T4_multiplicative_random": true,
+      "T4_n_pairs": 40
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "n": 4,
+      "c": 2,
+      "T1_theta_pow_n_is_id": true,
+      "T2_x_relation_and_theta_n_fixes_coef": true,
+      "T5_phi_one_is_identity": true,
+      "T3_rank_image": 72,
+      "T3_dim_domain": 72,
+      "T3_dim_target": 72,
+      "T3_bijective": true,
+      "T4_multiplicative_random": true,
+      "T4_n_pairs": 40
+    }
+  ],
+  "structure": [
+    {
+      "k": 1,
+      "n": 2,
+      "c": 2,
+      "dim_R_over_Fp": 2,
+      "is_commutative": true,
+      "centre_dim_over_Fp": 2
+    },
+    {
+      "k": 2,
+      "n": 2,
+      "c": 2,
+      "dim_R_over_Fp": 4,
+      "is_commutative": false,
+      "centre_dim_over_Fp": 1
+    },
+    {
+      "k": 2,
+      "n": 2,
+      "c": 4,
+      "dim_R_over_Fp": 4,
+      "is_commutative": false,
+      "centre_dim_over_Fp": 1
+    },
+    {
+      "k": 3,
+      "n": 2,
+      "c": 2,
+      "dim_R_over_Fp": 6,
+      "is_commutative": false,
+      "centre_dim_over_Fp": 3
+    }
+  ],
+  "all_checks_pass": true
+}

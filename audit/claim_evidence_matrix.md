@@ -22,3 +22,10 @@ Each claim used or made in the project, its source, and what supports it. Eviden
 | 16 | Literature: no prior skew/outer-twisted codes over M_m(A_k) | this project | Search only (7 logged queries) | `literature/novelty_audit.md` | NOT ESTABLISHED |
 | 17 | Euclidean-dual transfer ψ'(C^⊥) = ψ(C)^⊥ | this project | Proof (Theorem R(e)) + Comp | `pilot_results.json` P7 | Verified |
 | 18 | Hermitian dual transfer | this project | None | — | OPEN (OQ2) |
+
+## Additions (session 2)
+| 19 | Theorem O1: S[x;Θ]/(x^n−1) ≅ M_3(A_k[z;τ_c]/(z^n−1)) for n even, c^n=1 | this project | Proof + Comp (7 cases, negative control) | `mathematics/proofs/outer_twist_reduction.md`; `results/outer_twist/outer_twist_reduction.json` | Verified |
+| 20 | Corollary O2: left ideals of M_m(N) ↔ left N-submodules of N^{1×m} | this project | Proof (standard) | `outer_twist_reduction.md` | Verified (standard fact; proof sketch) |
+| 21 | Lemma R-structure: J(R)=uR, R/J ≅ F_p×F_p for n=2, p odd; R not local | this project | Proof + Comp (dims, commutativity, centre) | `outer_twist_reduction.md`; JSON `structure` | Verified |
+| 22 | Outer-twisted codes are not reducible to commutative coefficient rings (k≥2, c≠1) | this project | Comp (centre/commutativity) + Proof | same | Verified for the coefficient ring; equivalence of codes not addressed |
+| 23 | Odd-n collapse in skew cyclic codes over F_q+uF_q+vF_q (Thm 4.4) | arXiv:1504.07831 | Snippet only | — | UNVERIFIED (snippet) |

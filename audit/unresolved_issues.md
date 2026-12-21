@@ -26,3 +26,11 @@ Severity: **H** = affects a claim or a publication decision; **M** = affects com
 | P7 | L | Classical code tables and quantum code tables (`tables/classical_code_table.csv`, `tables/quantum_code_table.csv`) are not yet produced because no Gray-image code has been built yet. | OPEN (Phases 4, 7). |
 | P8 | L | Manuscript (`manuscript/`) not started, deliberately (per the prompt: no manuscript before the construction is established). | By design. |
 | P9 | M | `sympy` was installed in the venv but not used; the pilot relies only on numpy int64 arithmetic. Overflow is not a risk for p ≤ 7 and small matrices, but a guard would be prudent for larger p. | Noted. |
+
+## Session 2 additions
+| ID | Sev | Issue | Status |
+|---|---|---|---|
+| O1 | H | Outer-twist codes are left R-submodules of R^3, R = A_k[z;τ]/(z²−1). Distances, Gray map, and quantum codes for these are not computed. | OPEN |
+| O2 | M | Novelty of the combined object (matrix lift of skew quotient over chain ring) not established; search incomplete. | OPEN |
+| O3 | M | Euclidean/Hermitian duals for outer-twisted codes not derived. | OPEN |
+| O4 | L | Snippet-only citations: arXiv:1504.07831 Thm 4.4; Dinh 2016 (MPE); Dinh et al. DM 2021; arXiv:1408.5445. Need full-text check before use. | OPEN |

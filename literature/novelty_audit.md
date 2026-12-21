@@ -28,3 +28,10 @@ See `audit/unresolved_issues.md` items A1–A6. Most important: Joshi et al.'s G
 1. Full search for "skew" AND ("matrix ring" OR "M_n(") in zbMATH, MathSciNet, Google Scholar, arXiv (cs.IT, math.RA).
 2. Search for twisted/outer-automorphism codes over matrix rings (Oggier–Solé line; Alahmadi–Solé line).
 3. Test C2 computationally (k=2, c=−1, n=2): decide whether S[x;τ]/(x²−1) splits.
+
+## Addendum (session 2): outer-twist reduction
+- New reduction: for n even, c^n = 1, Θ = Ad(P)∘τ_c, S[x;Θ]/(x^n−1) ≅ M_3(R), R = A_k[z;τ_c]/(z^n−1) (Theorem O1, `mathematics/proofs/outer_twist_reduction.md`; computed for seven cases). Codes = left R-submodules of R^3 (Corollary O2).
+- Structure: for n = 2, p odd, R is semilocal with J(R) = uR and R/J ≅ F_p×F_p; not local (so not a chain ring); noncommutative for k ≥ 2.
+- Novelty assessment: the reduction is a matrix-lift of a skew-constacyclic quotient over the chain ring A_k (Jitman et al. / Dinh et al. framework) combined with the M_3(A_k) setting (Joshi et al.). Category: **B/C (combination of known layers, potentially new as a combined object; not established)**. Not a proof of novelty. The literature search remains incomplete.
+- Distinctness from earlier work: Theorem O1 is not a collapse to commutative coefficients (R noncommutative for k ≥ 2 with c ≠ 1), unlike the inner-twist case (Theorem R) and unlike the odd-n collapse in arXiv:1504.07831 Thm 4.4 (snippet).
+- Decision: continue the outer-twist direction only as a *structure* result; do not claim quantum codes or distance results from it yet.
