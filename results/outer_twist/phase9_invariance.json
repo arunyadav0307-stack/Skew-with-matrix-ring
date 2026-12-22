@@ -1,0 +1,204 @@
+{
+  "description": "Phase 9 invariance audit of delta(N) (m=1, c=-1, k=3)",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 3,
+      "nontrivial_submodules": 26,
+      "base": {
+        "nonsplit": 12,
+        "dual_nonsplit": 4
+      },
+      "tests": {
+        "scalar": {
+          "changed": 0,
+          "total": 26
+        },
+        "u_to_alpha": {
+          "changed": 0,
+          "total": 26
+        },
+        "right_unit_multiplication": {
+          "units_tested": 162,
+          "units_changing_delta": 144,
+          "units_preserving_delta_on_all_submodules": 18,
+          "per_unit_sample": {
+            "[1, 0, 0, 0, 0, 0]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 0, 1]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 0, 2]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 1, 0]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 1, 1]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 1, 2]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 2, 0]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 2, 1]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 0, 0, 2, 2]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 1, 0, 0, 0]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 1, 0, 0, 1]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 26
+            },
+            "[1, 0, 1, 0, 0, 2]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 26
+            }
+          }
+        }
+      }
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "nontrivial_submodules": 38,
+      "base": {
+        "nonsplit": 24,
+        "dual_nonsplit": 8
+      },
+      "tests": {
+        "scalar": {
+          "changed": 0,
+          "total": 38
+        },
+        "u_to_alpha": {
+          "changed": 0,
+          "total": 38
+        },
+        "right_unit_multiplication": {
+          "units_tested": 7500,
+          "units_changing_delta": 7200,
+          "units_preserving_delta_on_all_submodules": 300,
+          "per_unit_sample": {
+            "[1, 0, 0, 0, 0, 0]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 0, 1]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 0, 2]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 0, 3]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 0, 4]": {
+              "split_changed": 0,
+              "delta_changed": 0,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 1, 0]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 1, 1]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 1, 2]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 1, 3]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 1, 4]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 2, 0]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 38
+            },
+            "[1, 0, 0, 0, 2, 1]": {
+              "split_changed": 12,
+              "delta_changed": 12,
+              "dual_changed": 0,
+              "total": 38
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "description": "Phase 9 unit-orbit classes of left ideals of R, c=-1, m=1",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 2,
+      "c": 2,
+      "m": 1,
+      "submodules": 11,
+      "unit_orbits": 7,
+      "dual_containing_orbits": 3,
+      "dual_containing_orbits_detail": [
+        {
+          "dimN": 2,
+          "radical_profile": [
+            2,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        }
+      ],
+      "nonsplit_orbits_all_contain_split": true
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 2,
+      "m": 1,
+      "submodules": 26,
+      "unit_orbits": 14,
+      "dual_containing_orbits": 7,
+      "dual_containing_orbits_detail": [
+        {
+          "dimN": 4,
+          "radical_profile": [
+            4,
+            2,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 4,
+          "radical_profile": [
+            4,
+            2,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 4,
+          "radical_profile": [
+            4,
+            2,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 5,
+          "radical_profile": [
+            5,
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 5,
+          "radical_profile": [
+            5,
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        }
+      ],
+      "nonsplit_orbits_all_contain_split": true
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 4,
+      "m": 1,
+      "submodules": 15,
+      "unit_orbits": 7,
+      "dual_containing_orbits": 3,
+      "dual_containing_orbits_detail": [
+        {
+          "dimN": 2,
+          "radical_profile": [
+            2,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        }
+      ],
+      "nonsplit_orbits_all_contain_split": true
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "c": 4,
+      "m": 1,
+      "submodules": 38,
+      "unit_orbits": 14,
+      "dual_containing_orbits": 7,
+      "dual_containing_orbits_detail": [
+        {
+          "dimN": 4,
+          "radical_profile": [
+            4,
+            2,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 4,
+          "radical_profile": [
+            4,
+            2,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 4,
+          "radical_profile": [
+            4,
+            2,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 5,
+          "radical_profile": [
+            5,
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 5,
+          "radical_profile": [
+            5,
+            3,
+            1,
+            0
+          ],
+          "orbit_contains_split": true
+        },
+        {
+          "dimN": 3,
+          "radical_profile": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "orbit_contains_split": true
+        }
+      ],
+      "nonsplit_orbits_all_contain_split": true
+    }
+  ]
+}

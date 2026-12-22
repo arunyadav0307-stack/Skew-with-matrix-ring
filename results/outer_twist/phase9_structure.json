@@ -1,0 +1,278 @@
+{
+  "description": "Phase 9 exhaustive structural census (c=+-1)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "cyclic_submodules": 10,
+      "nontrivial_submodules": 11,
+      "exhaustive": true,
+      "nonsplit": 4,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[2, 0, 0] dimN=2": 1,
+        "split=True profile=[3, 1, 0] dimN=3": 2
+      },
+      "seconds": 0.03
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "cyclic_submodules": 8,
+      "nontrivial_submodules": 7,
+      "exhaustive": true,
+      "nonsplit": 0,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[2, 0, 0] dimN=2": 1,
+        "split=True profile=[3, 1, 0] dimN=3": 2
+      },
+      "seconds": 0.02
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "cyclic_submodules": 14,
+      "nontrivial_submodules": 15,
+      "exhaustive": true,
+      "nonsplit": 8,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[2, 0, 0] dimN=2": 1,
+        "split=True profile=[3, 1, 0] dimN=3": 2
+      },
+      "seconds": 0.13
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "cyclic_submodules": 8,
+      "nontrivial_submodules": 7,
+      "exhaustive": true,
+      "nonsplit": 0,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[2, 0, 0] dimN=2": 1,
+        "split=True profile=[3, 1, 0] dimN=3": 2
+      },
+      "seconds": 0.12
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "cyclic_submodules": 23,
+      "nontrivial_submodules": 26,
+      "exhaustive": true,
+      "nonsplit": 12,
+      "dual_containing": 11,
+      "dual_containing_nonsplit": 4,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 2, 0, 0] dimN=4": 1,
+        "split=True profile=[4, 2, 1, 0] dimN=4": 2,
+        "split=False profile=[4, 2, 1, 0] dimN=4": 4,
+        "split=True profile=[3, 1, 0, 0] dimN=3": 2,
+        "split=True profile=[5, 3, 1, 0] dimN=5": 2
+      },
+      "seconds": 0.31
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "cyclic_submodules": 15,
+      "nontrivial_submodules": 14,
+      "exhaustive": true,
+      "nonsplit": 0,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 2, 0, 0] dimN=4": 1,
+        "split=True profile=[5, 3, 1, 0] dimN=5": 2
+      },
+      "seconds": 0.27
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "m": 1,
+      "c": 6,
+      "n": 4,
+      "cyclic_submodules": 18,
+      "nontrivial_submodules": 19,
+      "exhaustive": true,
+      "nonsplit": 12,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[2, 0, 0] dimN=2": 1,
+        "split=True profile=[3, 1, 0] dimN=3": 2
+      },
+      "seconds": 0.5
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "cyclic_submodules": 8,
+      "nontrivial_submodules": 7,
+      "exhaustive": true,
+      "nonsplit": 0,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[2, 0, 0] dimN=2": 1,
+        "split=True profile=[3, 1, 0] dimN=3": 2
+      },
+      "seconds": 0.47
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "m": 1,
+      "c": 4,
+      "n": 6,
+      "cyclic_submodules": 35,
+      "nontrivial_submodules": 38,
+      "exhaustive": true,
+      "nonsplit": 24,
+      "dual_containing": 15,
+      "dual_containing_nonsplit": 8,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 2, 0, 0] dimN=4": 1,
+        "split=True profile=[4, 2, 1, 0] dimN=4": 2,
+        "split=False profile=[4, 2, 1, 0] dimN=4": 8,
+        "split=True profile=[3, 1, 0, 0] dimN=3": 2,
+        "split=True profile=[5, 3, 1, 0] dimN=5": 2
+      },
+      "seconds": 5.3
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "cyclic_submodules": 15,
+      "nontrivial_submodules": 14,
+      "exhaustive": true,
+      "nonsplit": 0,
+      "dual_containing": 3,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 2, 0, 0] dimN=4": 1,
+        "split=True profile=[5, 3, 1, 0] dimN=5": 2
+      },
+      "seconds": 5.27
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "m": 1,
+      "c": 2,
+      "n": 8,
+      "cyclic_submodules": 48,
+      "nontrivial_submodules": 59,
+      "exhaustive": true,
+      "nonsplit": 36,
+      "dual_containing": 12,
+      "dual_containing_nonsplit": 4,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 2, 0, 0, 0] dimN=4": 1,
+        "split=True profile=[6, 4, 2, 0, 0] dimN=6": 1,
+        "split=True profile=[6, 4, 2, 1, 0] dimN=6": 2,
+        "split=False profile=[6, 4, 2, 1, 0] dimN=6": 4,
+        "split=True profile=[5, 3, 1, 0, 0] dimN=5": 2,
+        "split=True profile=[7, 5, 3, 1, 0] dimN=7": 2
+      },
+      "seconds": 3.76
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "m": 1,
+      "c": 1,
+      "n": 8,
+      "cyclic_submodules": 24,
+      "nontrivial_submodules": 23,
+      "exhaustive": true,
+      "nonsplit": 0,
+      "dual_containing": 8,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 2, 0, 0, 0] dimN=4": 1,
+        "split=True profile=[6, 4, 2, 0, 0] dimN=6": 1,
+        "split=True profile=[5, 3, 1, 0, 0] dimN=5": 2,
+        "split=True profile=[6, 4, 2, 1, 0] dimN=6": 2,
+        "split=True profile=[7, 5, 3, 1, 0] dimN=7": 2
+      },
+      "seconds": 3.44
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 2,
+      "n": 8,
+      "cyclic_submodules": 312,
+      "nontrivial_submodules": 959,
+      "exhaustive": true,
+      "nonsplit": 736,
+      "dual_containing": 35,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 0, 0] dimN=4": 1,
+        "split=True profile=[6, 2, 0] dimN=6": 18,
+        "split=True profile=[5, 1, 0] dimN=5": 8,
+        "split=True profile=[7, 3, 0] dimN=7": 8
+      },
+      "seconds": 28.7
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 1,
+      "n": 8,
+      "cyclic_submodules": 288,
+      "nontrivial_submodules": 527,
+      "exhaustive": true,
+      "nonsplit": 0,
+      "dual_containing": 35,
+      "dual_containing_nonsplit": 0,
+      "dual_containing_by_profile": {
+        "split=True profile=[4, 0, 0] dimN=4": 1,
+        "split=True profile=[6, 2, 0] dimN=6": 18,
+        "split=True profile=[5, 1, 0] dimN=5": 8,
+        "split=True profile=[7, 3, 0] dimN=7": 8
+      },
+      "seconds": 16.25
+    }
+  ]
+}
