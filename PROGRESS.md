@@ -28,3 +28,14 @@ Last update: 2026-12-21.
 1. Repository: the work stays on this branch (the session is bound to it). Creating a separate GitHub repository needs the user's approval.
 2. Direction: the inner-twist pilot is NO-GO for novelty. Choose whether to pursue the outer-twist direction (C1) or another direction.
 3. Scope of the next session: complete literature search (needs database access), or go straight to Phase 4 on Paper 2's codes (Gray-image F_27-linearity and dual-containment checks, audit A2–A4).
+
+## Session 3 (2026-12-22, autonomous run: Phase 5 Steps 1–8)
+- Step 1 structural audit: Theorem O1 re-checked; no error found. Repository restored to origin `e9c0437`.
+- Step 2 classical enumeration: left submodule counts (skew vs untwisted) recorded.
+- Step 3 matrix lift: Corollary O2 proved (not computed inside M_3).
+- Step 4 Gray map: NOT done.
+- Step 5 duality: Proposition D proved (socle form); CSS parameters computed but coordinate-dependent; no twist effect detected.
+- Step 6 novelty: quantum method known in literature (snippets); novelty not established.
+- Step 7 regression: 12 tests pass.
+- Step 8 decision: no manuscript. See `audit/phase_reports/phase_5_session3.md`.
+- Final status for this session: POTENTIAL NOVELTY NOT ESTABLISHED (structure verified; quantum codes computed but not intrinsic and likely overlapping).

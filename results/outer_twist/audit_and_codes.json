@@ -1,0 +1,284 @@
+{
+  "description": "Session 3 audit and enumeration of left submodules of R^m, R = A_k[z;tau]/(z^2-1)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "structure": [
+    {
+      "p": 3,
+      "k": 2,
+      "c": 2,
+      "idempotents_ok": true,
+      "peirce_dims": {
+        "eRe": 1,
+        "eRf": 1,
+        "fRe": 1,
+        "fRf": 1
+      },
+      "twisted_commutation_rule_ok": true,
+      "commutative": false,
+      "dim_R": 4
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 4,
+      "idempotents_ok": true,
+      "peirce_dims": {
+        "eRe": 1,
+        "eRf": 1,
+        "fRe": 1,
+        "fRf": 1
+      },
+      "twisted_commutation_rule_ok": true,
+      "commutative": false,
+      "dim_R": 4
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 2,
+      "idempotents_ok": true,
+      "peirce_dims": {
+        "eRe": 2,
+        "eRf": 1,
+        "fRe": 1,
+        "fRf": 2
+      },
+      "twisted_commutation_rule_ok": true,
+      "commutative": false,
+      "dim_R": 6
+    }
+  ],
+  "enumeration": {
+    "p3_k1_m1": {
+      "skew_c=-1": {
+        "c": 2,
+        "total_submodules": 4,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 2,
+          "2": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 2
+          },
+          "2": {
+            "1": 1
+          }
+        },
+        "seconds": 0.0
+      },
+      "untwisted_c=1": {
+        "c": 1,
+        "total_submodules": 4,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 2,
+          "2": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 2
+          },
+          "2": {
+            "1": 1
+          }
+        },
+        "seconds": 0.0
+      }
+    },
+    "p3_k2_m1": {
+      "skew_c=-1": {
+        "c": 2,
+        "total_submodules": 13,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 2,
+          "2": 7,
+          "3": 2,
+          "4": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 2
+          },
+          "2": {
+            "1": 7
+          },
+          "3": {
+            "1": 2
+          },
+          "4": {
+            "1": 1
+          }
+        },
+        "seconds": 0.02
+      },
+      "untwisted_c=1": {
+        "c": 1,
+        "total_submodules": 9,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 2,
+          "2": 3,
+          "3": 2,
+          "4": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 2
+          },
+          "2": {
+            "1": 3
+          },
+          "3": {
+            "1": 2
+          },
+          "4": {
+            "1": 1
+          }
+        },
+        "seconds": 0.02
+      }
+    },
+    "p5_k2_m1": {
+      "skew_c=-1": {
+        "c": 4,
+        "total_submodules": 17,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 2,
+          "2": 11,
+          "3": 2,
+          "4": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 2
+          },
+          "2": {
+            "1": 11
+          },
+          "3": {
+            "1": 2
+          },
+          "4": {
+            "1": 1
+          }
+        },
+        "seconds": 0.11
+      },
+      "untwisted_c=1": {
+        "c": 1,
+        "total_submodules": 9,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 2,
+          "2": 3,
+          "3": 2,
+          "4": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 2
+          },
+          "2": {
+            "1": 3
+          },
+          "3": {
+            "1": 2
+          },
+          "4": {
+            "1": 1
+          }
+        },
+        "seconds": 0.11
+      }
+    },
+    "p3_k2_m2": {
+      "skew_c=-1": {
+        "c": 2,
+        "total_submodules": 961,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 8,
+          "2": 90,
+          "3": 176,
+          "4": 411,
+          "5": 176,
+          "6": 90,
+          "7": 8,
+          "8": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 4,
+            "2": 4
+          },
+          "2": {
+            "1": 50,
+            "2": 40
+          },
+          "3": {
+            "1": 152,
+            "2": 24
+          },
+          "4": {
+            "1": 375,
+            "2": 36
+          },
+          "5": {
+            "1": 176
+          },
+          "6": {
+            "1": 90
+          }
+        },
+        "seconds": 61.78
+      },
+      "untwisted_c=1": {
+        "c": 1,
+        "total_submodules": 529,
+        "count_by_F_p_dim": {
+          "0": 1,
+          "1": 8,
+          "2": 42,
+          "3": 112,
+          "4": 203,
+          "5": 112,
+          "6": 42,
+          "7": 8,
+          "8": 1
+        },
+        "symbol_min_distance_hist_by_dim(dim<=6)": {
+          "1": {
+            "1": 4,
+            "2": 4
+          },
+          "2": {
+            "1": 26,
+            "2": 16
+          },
+          "3": {
+            "1": 88,
+            "2": 24
+          },
+          "4": {
+            "1": 167,
+            "2": 36
+          },
+          "5": {
+            "1": 112
+          },
+          "6": {
+            "1": 42
+          }
+        },
+        "seconds": 25.6
+      }
+    }
+  }
+}

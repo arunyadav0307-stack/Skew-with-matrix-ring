@@ -1,0 +1,719 @@
+{
+  "description": "parameter multisets under different coordinate changes M (shuffled congruence search)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 2,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 3,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 4,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 2,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 3,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 4,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.0
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_5": 2
+      },
+      "label": "skew",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_5": 1,
+        "[[4,2,2]]_5": 1
+      },
+      "label": "skew",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 2,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,2]]_5": 2
+      },
+      "label": "skew",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 3,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_5": 1,
+        "[[4,2,2]]_5": 1
+      },
+      "label": "skew",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 4,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,2]]_5": 2
+      },
+      "label": "skew",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_5": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_5": 1,
+        "[[4,2,2]]_5": 1
+      },
+      "label": "untwisted",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 2,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,2]]_5": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 3,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_5": 1,
+        "[[4,2,2]]_5": 1
+      },
+      "label": "untwisted",
+      "seconds": 0.2
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 4,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,2]]_5": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.1
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,1]]_3": 1,
+        "[[6,4,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 2,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,2]]_3": 1,
+        "[[6,4,1]]_3": 1
+      },
+      "label": "skew",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 3,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,1]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 4,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,2]]_3": 2
+      },
+      "label": "skew",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,1]]_3": 1,
+        "[[6,4,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.2
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 2,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,2]]_3": 1,
+        "[[6,4,1]]_3": 1
+      },
+      "label": "untwisted",
+      "seconds": 0.2
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 3,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,1]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.2
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 4,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,2]]_3": 1,
+        "[[6,4,2]]_3": 2
+      },
+      "label": "untwisted",
+      "seconds": 0.2
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 2,
+      "n": 8,
+      "gram_rank_R": 4,
+      "gram_rank_full": 8,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 35,
+      "quantum_parameters_count": {
+        "[[8,4,1]]_3": 11,
+        "[[8,4,2]]_3": 7,
+        "[[8,6,1]]_3": 8,
+        "[[8,2,2]]_3": 7,
+        "[[8,2,1]]_3": 1
+      },
+      "label": "skew",
+      "seconds": 67.3
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 2,
+      "n": 8,
+      "gram_rank_R": 4,
+      "gram_rank_full": 8,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 35,
+      "quantum_parameters_count": {
+        "[[8,4,2]]_3": 11,
+        "[[8,4,1]]_3": 7,
+        "[[8,6,1]]_3": 8,
+        "[[8,2,2]]_3": 8
+      },
+      "label": "skew",
+      "seconds": 69.4
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 1,
+      "n": 8,
+      "gram_rank_R": 4,
+      "gram_rank_full": 8,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 0,
+      "dual_containing_nontrivial_submodules": 35,
+      "quantum_parameters_count": {
+        "[[8,4,1]]_3": 11,
+        "[[8,4,2]]_3": 7,
+        "[[8,2,2]]_3": 7,
+        "[[8,6,1]]_3": 8,
+        "[[8,2,1]]_3": 1
+      },
+      "label": "untwisted",
+      "seconds": 22.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 1,
+      "n": 8,
+      "gram_rank_R": 4,
+      "gram_rank_full": 8,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "det_G_mod_p": 1,
+      "coordinate_seed": 1,
+      "dual_containing_nontrivial_submodules": 35,
+      "quantum_parameters_count": {
+        "[[8,4,2]]_3": 11,
+        "[[8,4,1]]_3": 7,
+        "[[8,2,2]]_3": 8,
+        "[[8,6,1]]_3": 8
+      },
+      "label": "untwisted",
+      "seconds": 22.9
+    }
+  ]
+}

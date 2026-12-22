@@ -1,0 +1,187 @@
+{
+  "description": "form-dual of left submodules of R^m under B(x,y)=sum eps(x_j sigma(y_j))",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 1,
+      "m": 1,
+      "c": 2,
+      "n": 2,
+      "sigma_betas": {
+        "0,0": 1,
+        "1,0": 1
+      },
+      "stats": {
+        "total": 4,
+        "dual_is_submodule": 2,
+        "dual_not_submodule": 0,
+        "dual_containing_nontrivial": 0,
+        "dims_dual_sum_to_n": 2,
+        "dim_hist": {
+          "1": 2
+        }
+      },
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 2
+      },
+      "stats": {
+        "total": 13,
+        "dual_is_submodule": 11,
+        "dual_not_submodule": 0,
+        "dual_containing_nontrivial": 0,
+        "dims_dual_sum_to_n": 0,
+        "dim_hist": {
+          "4": 3,
+          "3": 8
+        }
+      },
+      "seconds": 0.0
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 4
+      },
+      "stats": {
+        "total": 17,
+        "dual_is_submodule": 15,
+        "dual_not_submodule": 0,
+        "dual_containing_nontrivial": 0,
+        "dims_dual_sum_to_n": 0,
+        "dim_hist": {
+          "4": 3,
+          "3": 12
+        }
+      },
+      "seconds": 0.1
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "0,2": 1,
+        "1,0": 1,
+        "1,1": 2,
+        "1,2": 1
+      },
+      "stats": {
+        "total": 28,
+        "dual_is_submodule": 26,
+        "dual_not_submodule": 0,
+        "dual_containing_nontrivial": 0,
+        "dims_dual_sum_to_n": 0,
+        "dim_hist": {
+          "6": 12,
+          "5": 14
+        }
+      },
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 2,
+      "n": 8,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 2
+      },
+      "stats": {
+        "total": 961,
+        "dual_is_submodule": 959,
+        "dual_not_submodule": 0,
+        "dual_containing_nontrivial": 0,
+        "dims_dual_sum_to_n": 0,
+        "dim_hist": {
+          "8": 35,
+          "6": 492,
+          "7": 352,
+          "5": 80
+        }
+      },
+      "seconds": 69.3
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 1
+      },
+      "stats": {
+        "total": 9,
+        "dual_is_submodule": 7,
+        "dual_not_submodule": 0,
+        "dual_containing_nontrivial": 0,
+        "dims_dual_sum_to_n": 0,
+        "dim_hist": {
+          "4": 3,
+          "3": 4
+        }
+      },
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 1,
+      "n": 8,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 1
+      },
+      "stats": {
+        "total": 529,
+        "dual_is_submodule": 527,
+        "dual_not_submodule": 0,
+        "dual_containing_nontrivial": 0,
+        "dims_dual_sum_to_n": 0,
+        "dim_hist": {
+          "8": 35,
+          "6": 268,
+          "7": 192,
+          "5": 32
+        }
+      },
+      "seconds": 23.8
+    }
+  ]
+}

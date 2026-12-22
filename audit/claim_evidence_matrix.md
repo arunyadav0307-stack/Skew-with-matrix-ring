@@ -29,3 +29,15 @@ Each claim used or made in the project, its source, and what supports it. Eviden
 | 21 | Lemma R-structure: J(R)=uR, R/J ≅ F_p×F_p for n=2, p odd; R not local | this project | Proof + Comp (dims, commutativity, centre) | `outer_twist_reduction.md`; JSON `structure` | Verified |
 | 22 | Outer-twisted codes are not reducible to commutative coefficient rings (k≥2, c≠1) | this project | Comp (centre/commutativity) + Proof | same | Verified for the coefficient ring; equivalence of codes not addressed |
 | 23 | Odd-n collapse in skew cyclic codes over F_q+uF_q+vF_q (Thm 4.4) | arXiv:1504.07831 | Snippet only | — | UNVERIFIED (snippet) |
+
+## Additions (session 3)
+| 24 | Structure of R: idempotents e=(1+z)/2, f=(1−z)/2; Peirce dims (k=2: 1,1,1,1; k=3: eRe=2, eRf=1, fRe=1, fRf=2); e u^t = u^t·(e if c^t=1, else f) | this project | Comp + Proof | `computations/python/outer_twist_audit_and_codes.py` → `results/outer_twist/audit_and_codes.json` | Verified |
+| 25 | Left-submodule counts of R (m=1): skew 13 vs untwisted 9 (p=3,k=2); 17 vs 9 (p=5,k=2); R^2 (p=3,k=2): 961 vs 529 | this project | Comp (exhaustive lattice closure); commutative counts checked by hand (9 = 3·3) | `audit_and_codes.json` | Verified (computational) |
+| 26 | Anti-automorphism σ(u)=du, σ(z)=sz with d^{k−1}=1, s²=1 | this project | Proof (Lemma 1) + Comp | `outer_twist_duality.md`; `form_test.json` | Verified |
+| 27 | Socle functional ε nondegenerate: ε(Ra)=0 ⇒ a=0 | this project | Proof (Lemma 2) | `outer_twist_duality.md` | Verified |
+| 28 | Proposition D: N^B is a left submodule, dim n−dimN, (N^B)^B=N | this project | Proof + Comp (dual is submodule for all nontrivial N in 6 families) | `outer_twist_duality.md`; `quantum_css.json` | Verified |
+| 29 | CSS quantum codes [[n,2dimN−n,d]]_p from dual-containing submodules (coordinate-dependent) | this project | Comp (exact enumeration) | `results/outer_twist/quantum_css.json`, `quantum_css_robustness.json` | Computed; coordinate-dependent |
+| 30 | No twist effect on CSS parameter multisets (skew = untwisted for each seed) | this project | Comp | `quantum_css_robustness.json` | Computed (small sizes) |
+| 31 | Euclidean-coordinate dual-containment: no nontrivial submodule | this project | Comp | `results/outer_twist/css_parameters.json` | Computed (superseded method, kept) |
+| 32 | Constant-term form degenerate (rank 2 of 2k) | this project | Comp | `form_test.json` | Computed (superseded) |
+| 33 | Qudit CSS theorem (standard, used not re-derived) | literature standard | Lit | — | Not re-verified against a source |

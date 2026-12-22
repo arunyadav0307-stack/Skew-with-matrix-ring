@@ -1,0 +1,171 @@
+{
+  "description": "CSS qudit parameters from submodules with Frobenius-form duality",
+  "caveat": "weights in M-coordinates (F_p-basis choice); CSS over F_p (standard qudit construction, not re-derived)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 2
+      },
+      "det_G_mod_p": 1,
+      "coordinate_seed": null,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "seconds": 0.0
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 4
+      },
+      "det_G_mod_p": 1,
+      "coordinate_seed": null,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,2]]_5": 2
+      },
+      "seconds": 0.1
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "gram_rank_R": 6,
+      "gram_rank_full": 6,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "0,2": 1,
+        "1,0": 1,
+        "1,1": 2,
+        "1,2": 1
+      },
+      "det_G_mod_p": 1,
+      "coordinate_seed": null,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[6,2,1]]_3": 1,
+        "[[6,4,1]]_3": 2
+      },
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "gram_rank_R": 4,
+      "gram_rank_full": 4,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 1
+      },
+      "det_G_mod_p": 1,
+      "coordinate_seed": null,
+      "dual_containing_nontrivial_submodules": 3,
+      "quantum_parameters_count": {
+        "[[4,2,1]]_3": 2
+      },
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 2,
+      "n": 8,
+      "gram_rank_R": 4,
+      "gram_rank_full": 8,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 2
+      },
+      "det_G_mod_p": 1,
+      "coordinate_seed": null,
+      "dual_containing_nontrivial_submodules": 35,
+      "quantum_parameters_count": {
+        "[[8,4,1]]_3": 14,
+        "[[8,4,2]]_3": 4,
+        "[[8,6,1]]_3": 8,
+        "[[8,2,1]]_3": 4,
+        "[[8,2,2]]_3": 4
+      },
+      "seconds": 61.1
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 1,
+      "n": 8,
+      "gram_rank_R": 4,
+      "gram_rank_full": 8,
+      "gram_symmetric": true,
+      "det_G_square": true,
+      "congruent_to_I": true,
+      "sigma_betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 1
+      },
+      "det_G_mod_p": 1,
+      "coordinate_seed": null,
+      "dual_containing_nontrivial_submodules": 35,
+      "quantum_parameters_count": {
+        "[[8,4,1]]_3": 14,
+        "[[8,4,2]]_3": 4,
+        "[[8,2,1]]_3": 4,
+        "[[8,2,2]]_3": 4,
+        "[[8,6,1]]_3": 8
+      },
+      "seconds": 20.5
+    }
+  ]
+}

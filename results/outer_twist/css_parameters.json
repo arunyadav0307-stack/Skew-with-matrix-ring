@@ -1,0 +1,130 @@
+{
+  "description": "CSS qudit parameters from left submodules of R^m (skew vs untwisted)",
+  "caveat": "coordinate-dependent Euclidean duals; qudit CSS standard construction; no classical-to-quantum distance inference",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "families": [
+    {
+      "p": 3,
+      "k": 1,
+      "m": 1,
+      "c": 2,
+      "n": 2,
+      "total_submodules": 4,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "skew_c=-1",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 1,
+      "m": 1,
+      "c": 1,
+      "n": 2,
+      "total_submodules": 4,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "untwisted_c=1",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "n": 4,
+      "total_submodules": 13,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "skew_c=-1",
+      "seconds": 0.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "total_submodules": 9,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "untwisted_c=1",
+      "seconds": 0.0
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "n": 4,
+      "total_submodules": 17,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "skew_c=-1",
+      "seconds": 0.1
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "n": 4,
+      "total_submodules": 9,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "untwisted_c=1",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "n": 6,
+      "total_submodules": 28,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "skew_c=-1",
+      "seconds": 0.3
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "n": 6,
+      "total_submodules": 16,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "untwisted_c=1",
+      "seconds": 0.5
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 2,
+      "n": 8,
+      "total_submodules": 961,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "skew_c=-1",
+      "seconds": 65.0
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 1,
+      "n": 8,
+      "total_submodules": 529,
+      "dual_containing_submodules": 1,
+      "parameters": [],
+      "label": "untwisted_c=1",
+      "seconds": 85.5
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     "python": "3.11.2",
     "numpy": "2.4.6",
     "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
-    "date_utc": "2026-12-21",
+    "date_utc": "2026-12-22",
     "Theta": "Ad(P), P = diag(1,-1,1), P^2 = I",
     "ring": "S = M_3(F_p[u]/(u^k))"
   },
@@ -533,5 +533,5 @@
       ]
     }
   ],
-  "runtime_seconds": 0.71
+  "runtime_seconds": 0.82
 }

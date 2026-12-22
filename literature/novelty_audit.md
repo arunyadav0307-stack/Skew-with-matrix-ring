@@ -35,3 +35,11 @@ See `audit/unresolved_issues.md` items A1–A6. Most important: Joshi et al.'s G
 - Novelty assessment: the reduction is a matrix-lift of a skew-constacyclic quotient over the chain ring A_k (Jitman et al. / Dinh et al. framework) combined with the M_3(A_k) setting (Joshi et al.). Category: **B/C (combination of known layers, potentially new as a combined object; not established)**. Not a proof of novelty. The literature search remains incomplete.
 - Distinctness from earlier work: Theorem O1 is not a collapse to commutative coefficients (R noncommutative for k ≥ 2 with c ≠ 1), unlike the inner-twist case (Theorem R) and unlike the odd-n collapse in arXiv:1504.07831 Thm 4.4 (snippet).
 - Decision: continue the outer-twist direction only as a *structure* result; do not claim quantum codes or distance results from it yet.
+
+## Addendum (session 3): quantum-code novelty
+- The CSS-from-skew-codes-over-non-chain-rings method is established in the literature (Prakash–Verma–Singh QIP 2023; Verma–Prakash–Singh ACCT 2020; AIMS AMC 2021 on F[v]/(v²−1)-type rings; snippets only).
+- Our computed quantum codes come from F_p-linear submodules of R^m in F_p coordinates, using a socle-form duality (Proposition D, `mathematics/proofs/outer_twist_duality.md`). They are valid qudit CSS codes under the stated coordinate choice, but:
+  (i) parameters depend on the coordinate change (robustness data: different parameter multisets for different congruence choices) — no intrinsic distance;
+  (ii) skew (c = −1) and untwisted (c = 1) families give identical CSS parameter multisets in every tested seed → no twist effect detected;
+  (iii) parameters are small (d ≤ 2 in most cases) and have not been compared with any table.
+- Assessment: category **A/B** for the quantum direction (method known; the new ring is an unexplored instance but yields no computed advantage). NOT a novelty claim.

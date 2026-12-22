@@ -34,3 +34,15 @@ Severity: **H** = affects a claim or a publication decision; **M** = affects com
 | O2 | M | Novelty of the combined object (matrix lift of skew quotient over chain ring) not established; search incomplete. | OPEN |
 | O3 | M | Euclidean/Hermitian duals for outer-twisted codes not derived. | OPEN |
 | O4 | L | Snippet-only citations: arXiv:1504.07831 Thm 4.4; Dinh 2016 (MPE); Dinh et al. DM 2021; arXiv:1408.5445. Need full-text check before use. | OPEN |
+
+## Session 3 additions
+| ID | Sev | Issue | Status |
+|---|---|---|---|
+| S3-1 | H | Quantum codes depend on the coordinate change M (congruence choice); no intrinsic distance. Need a coordinate-free weight (e.g. symbol weight over R with a quantum code over F_{p^{2k}}), which is not constructed. | OPEN |
+| S3-2 | H | Quantum novelty: method already in literature (Prakash–Verma–Singh 2023; AIMS 2021; Verma–Prakash–Singh 2020; snippets). | OPEN — likely overlap |
+| S3-3 | M | No Gray map constructed for R (Step 4 not performed beyond the F_p-coordinate identification). | OPEN |
+| S3-4 | M | No comparison of parameters with any published table (no verified table access). | OPEN |
+| S3-5 | M | Standard qudit CSS theorem cited, not re-derived or verified from a source. | OPEN |
+| S3-6 | L | Earlier twisted-vs-untwisted quantum difference ([[8,4,2]]_3) was a coordinate artefact; resolved by robustness run. | CLOSED (artefact) |
+| S3-7 | L | Local git branch had been reset to the base commit in this session's sandbox; restored to origin e9c0437 (`git reset --mixed`), working tree verified; no content lost (backup in /tmp). | CLOSED |
+| S3-8 | L | Virtual environment was missing in this sandbox; recreated (numpy 2.4.6, pytest 9.2.0) at /home/user/.venv-research. | CLOSED |

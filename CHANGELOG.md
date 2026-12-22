@@ -42,3 +42,20 @@ All notable research-record changes, newest first. Earlier phase history is pres
 
 ## Not done (see PROGRESS.md)
 - Phases 4, 6, 7, 9, 10; complete literature search; Magma/Sage scripts.
+
+## [phase-5-session3] — 2026-12-22
+### Added
+- `mathematics/proofs/outer_twist_duality.md` (Lemmas 1–3, Proposition D, CSS corollary).
+- Scripts: `outer_twist_audit_and_codes.py`, `outer_twist_css.py` (superseded), `outer_twist_form.py`, `outer_twist_duality.py` (superseded), `outer_twist_quantum.py`, `outer_twist_quantum_robustness.py`.
+- Tests: `computations/tests/test_outer_twist.py`.
+- Results: `results/outer_twist/*.json`.
+- `audit/phase_reports/phase_5_session3.md`.
+
+### Key results
+- Left submodule counts: R (p=3,k=2) 13 vs 9 untwisted; R² 961 vs 529.
+- Socle-form duality is a proved involution on submodules.
+- CSS parameters from dual-containing submodules are coordinate-dependent; no twist effect in the tested families.
+
+### Corrected / superseded
+- Euclidean-coordinate dual scan and constant-term trace form: superseded (kept for the record).
+- Apparent twist effect in one coordinate choice: artefact.
