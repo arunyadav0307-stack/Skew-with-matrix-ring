@@ -1,0 +1,81 @@
+{
+ "description": "Exact class vs invariant-tuple separation for exhaustively enumerated isotropic families",
+ "meta": {
+  "python": "3.11.2",
+  "numpy": "2.4.6"
+ },
+ "cases": [
+  {
+   "p": 3,
+   "n": 4,
+   "r": 1,
+   "num_monomial_classes": 1,
+   "num_distinct_tuples": 1,
+   "tuple_separates_all_classes": true
+  },
+  {
+   "p": 5,
+   "n": 4,
+   "r": 1,
+   "num_monomial_classes": 2,
+   "num_distinct_tuples": 2,
+   "tuple_separates_all_classes": true
+  },
+  {
+   "p": 3,
+   "n": 6,
+   "r": 1,
+   "num_monomial_classes": 2,
+   "num_distinct_tuples": 2,
+   "tuple_separates_all_classes": true
+  },
+  {
+   "p": 3,
+   "n": 6,
+   "r": 2,
+   "num_monomial_classes": 2,
+   "num_distinct_tuples": 2,
+   "tuple_separates_all_classes": true
+  },
+  {
+   "p": 5,
+   "n": 6,
+   "r": 1,
+   "num_monomial_classes": 4,
+   "num_distinct_tuples": 4,
+   "tuple_separates_all_classes": true
+  },
+  {
+   "p": 5,
+   "n": 6,
+   "r": 2,
+   "num_monomial_classes": 6,
+   "num_distinct_tuples": 5,
+   "tuple_separates_all_classes": false
+  },
+  {
+   "p": 3,
+   "n": 8,
+   "r": 1,
+   "num_monomial_classes": 2,
+   "num_distinct_tuples": 2,
+   "tuple_separates_all_classes": true
+  },
+  {
+   "p": 3,
+   "n": 8,
+   "r": 2,
+   "num_monomial_classes": 4,
+   "num_distinct_tuples": 4,
+   "tuple_separates_all_classes": true
+  }
+ ],
+ "not_completed": [
+  {
+   "p": 3,
+   "n": 8,
+   "r": 3,
+   "reason": "run stopped after >25 min in the monomial canonicalisation of 44800 subspaces; not computed in Phase 13"
+  }
+ ]
+}

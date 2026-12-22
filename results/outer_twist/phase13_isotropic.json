@@ -1,0 +1,250 @@
+{
+ "description": "Phase 13 exact isotropic-subspace enumeration and d_max (Witt reduction)",
+ "meta": {
+  "python": "3.11.2",
+  "numpy": "2.4.6"
+ },
+ "results": [
+  {
+   "p": 3,
+   "n": 4,
+   "r": 1,
+   "num_isotropic_subspaces": 16,
+   "distance_histogram": {
+    "1": 16
+   },
+   "exact_dmax": 1,
+   "num_dmax_subspaces": 16,
+   "monomial_classes": 1,
+   "dmax_monomial_classes": 1,
+   "classes_by_d": {
+    "1": 1
+   },
+   "quantum_k": 2,
+   "quantum_d_note": null
+  },
+  {
+   "p": 3,
+   "n": 4,
+   "r": 2,
+   "num_isotropic_subspaces": 8,
+   "distance_histogram": {
+    "None": 8
+   },
+   "exact_dmax": null,
+   "num_dmax_subspaces": 0,
+   "monomial_classes": null,
+   "dmax_monomial_classes": null,
+   "classes_by_d": null,
+   "quantum_k": 0,
+   "quantum_d_note": "k=0: no logical operators, d undefined"
+  },
+  {
+   "p": 5,
+   "n": 4,
+   "r": 1,
+   "num_isotropic_subspaces": 36,
+   "distance_histogram": {
+    "1": 12,
+    "2": 24
+   },
+   "exact_dmax": 2,
+   "num_dmax_subspaces": 24,
+   "monomial_classes": 2,
+   "dmax_monomial_classes": 1,
+   "classes_by_d": {
+    "1": 1,
+    "2": 1
+   },
+   "quantum_k": 2,
+   "quantum_d_note": null
+  },
+  {
+   "p": 5,
+   "n": 4,
+   "r": 2,
+   "num_isotropic_subspaces": 12,
+   "distance_histogram": {
+    "None": 12
+   },
+   "exact_dmax": null,
+   "num_dmax_subspaces": 0,
+   "monomial_classes": null,
+   "dmax_monomial_classes": null,
+   "classes_by_d": null,
+   "quantum_k": 0,
+   "quantum_d_note": "k=0: no logical operators, d undefined"
+  },
+  {
+   "p": 3,
+   "n": 6,
+   "r": 1,
+   "num_isotropic_subspaces": 112,
+   "distance_histogram": {
+    "1": 80,
+    "2": 32
+   },
+   "exact_dmax": 2,
+   "num_dmax_subspaces": 32,
+   "monomial_classes": 2,
+   "dmax_monomial_classes": 1,
+   "classes_by_d": {
+    "1": 1,
+    "2": 1
+   },
+   "quantum_k": 4,
+   "quantum_d_note": null
+  },
+  {
+   "p": 3,
+   "n": 6,
+   "r": 2,
+   "num_isotropic_subspaces": 280,
+   "distance_histogram": {
+    "1": 120,
+    "2": 160
+   },
+   "exact_dmax": 2,
+   "num_dmax_subspaces": 160,
+   "monomial_classes": 2,
+   "dmax_monomial_classes": 1,
+   "classes_by_d": {
+    "1": 1,
+    "2": 1
+   },
+   "quantum_k": 2,
+   "quantum_d_note": null
+  },
+  {
+   "p": 5,
+   "n": 6,
+   "r": 1,
+   "num_isotropic_subspaces": 806,
+   "distance_histogram": {
+    "1": 486,
+    "2": 320
+   },
+   "exact_dmax": 2,
+   "num_dmax_subspaces": 320,
+   "monomial_classes": 4,
+   "dmax_monomial_classes": 1,
+   "classes_by_d": {
+    "1": 3,
+    "2": 1
+   },
+   "quantum_k": 4,
+   "quantum_d_note": null
+  },
+  {
+   "p": 5,
+   "n": 6,
+   "r": 2,
+   "num_isotropic_subspaces": 4836,
+   "distance_histogram": {
+    "1": 756,
+    "2": 4080
+   },
+   "exact_dmax": 2,
+   "num_dmax_subspaces": 4080,
+   "monomial_classes": 6,
+   "dmax_monomial_classes": 4,
+   "classes_by_d": {
+    "1": 2,
+    "2": 4
+   },
+   "quantum_k": 2,
+   "quantum_d_note": null
+  },
+  {
+   "p": 5,
+   "n": 6,
+   "r": 3,
+   "num_isotropic_subspaces": 312,
+   "distance_histogram": {
+    "None": 312
+   },
+   "exact_dmax": null,
+   "num_dmax_subspaces": 0,
+   "monomial_classes": null,
+   "dmax_monomial_classes": null,
+   "classes_by_d": null,
+   "quantum_k": 0,
+   "quantum_d_note": "k=0: no logical operators, d undefined"
+  },
+  {
+   "p": 3,
+   "n": 8,
+   "r": 1,
+   "num_isotropic_subspaces": 1120,
+   "distance_histogram": {
+    "1": 1120
+   },
+   "exact_dmax": 1,
+   "num_dmax_subspaces": 1120,
+   "monomial_classes": 2,
+   "dmax_monomial_classes": 2,
+   "classes_by_d": {
+    "1": 2
+   },
+   "quantum_k": 6,
+   "quantum_d_note": null
+  },
+  {
+   "p": 3,
+   "n": 8,
+   "r": 2,
+   "num_isotropic_subspaces": 36400,
+   "distance_histogram": {
+    "1": 22960,
+    "2": 13440
+   },
+   "exact_dmax": 2,
+   "num_dmax_subspaces": 13440,
+   "monomial_classes": 4,
+   "dmax_monomial_classes": 1,
+   "classes_by_d": {
+    "1": 3,
+    "2": 1
+   },
+   "quantum_k": 4,
+   "quantum_d_note": null
+  },
+  {
+   "p": 3,
+   "n": 8,
+   "r": 3,
+   "num_isotropic_subspaces": 44800,
+   "distance_histogram": {
+    "1": 8960,
+    "2": 35840
+   },
+   "exact_dmax": 2,
+   "num_dmax_subspaces": 35840,
+   "monomial_classes": 2,
+   "dmax_monomial_classes": 1,
+   "classes_by_d": {
+    "1": 1,
+    "2": 1
+   },
+   "quantum_k": 2,
+   "quantum_d_note": null
+  },
+  {
+   "p": 3,
+   "n": 8,
+   "r": 4,
+   "num_isotropic_subspaces": 2240,
+   "distance_histogram": {
+    "None": 2240
+   },
+   "exact_dmax": null,
+   "num_dmax_subspaces": 0,
+   "monomial_classes": null,
+   "dmax_monomial_classes": null,
+   "classes_by_d": null,
+   "quantum_k": 0,
+   "quantum_d_note": "k=0: no logical operators, d undefined"
+  }
+ ],
+ "orbit_checks": []
+}

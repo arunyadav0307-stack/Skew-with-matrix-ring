@@ -18,6 +18,13 @@ Last update: 2026-12-21.
 | 10 | Manuscript outline and draft | **Not started** (by design; the prompt says not before construction) | — |
 | 11 | Independent mathematical audit | **Preliminary** (issues A1–A8 recorded) | `audit/unresolved_issues.md` |
 
+## Session 6 — Phase 13 (independent audit, equivalence closure, novelty gate)
+- Phase 12 audited independently (`mathematics/proofs/phase13_independent_audit.md`); discrepancies D1–D4 recorded in `audit/phase13_corrections_phase12.md`.
+- Theorem W (frame-orbit theorem, proved via Witt): frame-optimised CSS family from a dual-containing ideal depends only on (n, dim N). Exact d-maxima computed for n = 4, 6, 8.
+- Four extra nonsplit ideals at (3,4,1): monomially equivalent to c=+1 codes (exact certificates).
+- Decision: C (STOP). Literature: Euclidean-hull QIP 2024 paper NOT read in full (paywalled preview only).
+- Phases 8–11 unchanged. Phase 7 final report and full Session 3 final report still owed.
+
 ## Session 2 (2026-12-21, autonomous run)
 - Outer-twist direction, n even, c^n=1: S[x;Θ]/(x^n−1) ≅ M_3(R), R = A_k[z;τ_c]/(z^n−1) (Theorem O1, proved; 7 exact cases pass; negative control fails as expected). Codes = left R-submodules of R^3.
 - For n=2, p odd: R has J(R)=uR, R/J ≅ F_p×F_p, so R is not a chain ring; noncommutative for k≥2.

@@ -2,6 +2,26 @@
 
 All notable research-record changes, newest first. Earlier phase history is preserved; nothing is deleted.
 
+## [phase-13-audit] — 2026-12-21 (session 6)
+### Added
+- `mathematics/proofs/phase13_independent_audit.md` (independent audit of Phase 12; exact vs sampled status).
+- `mathematics/proofs/phase13_equivalence_analysis.md` (Theorem W frame-orbit theorem; canonical monomial invariant; four extra ideals; candidate statement evaluation).
+- `audit/phase13_novelty_gate.md` (literature status with verification levels; gate; decision C).
+- `audit/phase13_corrections_phase12.md` (corrections to Phase 12; Phase 12 files unchanged).
+- Scripts: `phase13_ring_independent.py`, `phase13_isotropic.py`, `phase13_orbit_check.py`, `phase13_equivalence.py`, `phase13_tuple_separation.py`, `sympy_free_det.py`; tests `computations/tests/test_phase13.py`.
+- Results: `results/outer_twist/phase13_*.json`.
+
+### Key results
+- Theorem W (PROVED, Witt's extension theorem): for a dual-containing ideal N, the CSS duals over all frames are exactly the totally isotropic subspaces of dimension n − dim N. The frame-optimised family depends only on (n, dim N); twist and splitting are invisible.
+- EXACT: the maximum d over each isotropic family is computed for n = 4, 6, 8 (p = 3, 5); all Phase 12 sampled maxima equal the exact maxima.
+- EXACT: the four extra nonsplit c=−1 ideals at (3,4,1) give codes monomially equivalent to c=+1 codes (explicit verified certificates).
+- EXACT: the invariant tuple (k, d, WE(C), WE(C^⊥)) does not separate monomial classes in general ((5,6), r=2: 6 classes, 5 tuples).
+- Decision: C (STOP) for the outer-twisted quantum-advantage line.
+
+### Limitations
+- Euclidean-hull QIP 2024 paper (DOI 10.1007/s11128-023-04240-6): abstract and reference list only; full text not accessed.
+- Phase 12 sampling pairing discrepancy (D1) and weak Phase 12 tests (D2) recorded in the corrections file.
+
 ## [phase-5-outer-twist] — 2026-12-21 (session 2)
 ### Added
 - `mathematics/proofs/outer_twist_reduction.md` (Theorem O1, Corollary O2, Lemma R-structure).
