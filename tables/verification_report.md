@@ -17,3 +17,13 @@ Only computations that were actually run are listed. Each row points to the scri
 
 ## Software
 Python 3.11.2; numpy 2.4.6; pytest 9.2.0; sympy 1.14.0 (installed, not used). Platform: Linux sandbox.
+
+## Phase 7 runs (session 3)
+- `computations/python/phase7_weight_gray.py` → `results/outer_twist/phase7_weight_gray.json` (exit 0, ~90 s): Frobenius, σ, Gram, homogeneous weight, submodule homogeneous distances (m = 1, 2; c = ±1).
+- `computations/python/phase7_gray_search_t3.py` → `phase7_gray_search_t3.json` (exit 0, ~6 s): 780 PG(3,3) multisets for [18,4]_3 weights 9/12/18.
+- `computations/python/phase7_gray_iso_t3.py` → `phase7_gray_iso_t3.json` (exit 0, ~7 s): explicit F_3-linear isometry for both c.
+- `computations/python/phase7_gray_obstruction.py` (t = 1..12, m = 1) → `phase7_gray_obstruction.json` (exit 0): t = 1, 2 infeasible; t ≥ 3 feasible (necessary only).
+- `computations/python/phase7_gray_macwilliams_Rm.py` → `phase7_gray_macwilliams_Rm.json` (exit 0): m = 1..3 infeasible at t = 1.
+- `computations/python/phase7_gray_verify.py` → `phase7_gray_verify.json` (exit 0, ~2 s): exact weight identity on all 81 elements, GL_2 invariance test, MacWilliams m = 1..6.
+- `computations/tests/test_phase7.py`: 13 tests; `pytest computations/tests` → 25 passed (pilot 5, outer twist 7, Phase 7 13).
+- Not run: Magma/Sage (not installed); Hermitian duals; non-additive isometries.

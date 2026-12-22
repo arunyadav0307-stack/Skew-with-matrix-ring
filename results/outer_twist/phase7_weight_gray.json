@@ -1,0 +1,856 @@
+{
+  "description": "Phase 7: homogeneous weight, Gray obstruction, classical distances (p=3, k=2)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6",
+    "p": 3,
+    "k": 2
+  },
+  "ring": {
+    "c=2": {
+      "frobenius": {
+        "F1_eps_left_nondeg": true,
+        "F1_eps_right_nondeg": true,
+        "F1_is_frobenius": true,
+        "F2": {
+          "s=1": {
+            "anti_automorphism": true,
+            "bijective": true,
+            "eps_invariant": true
+          },
+          "s=2": {
+            "anti_automorphism": true,
+            "bijective": true,
+            "eps_invariant": true
+          }
+        }
+      },
+      "grams": {
+        "s=1": {
+          "B": {
+            "symmetric": false,
+            "rank_mod_p": 4,
+            "det_mod_p": 2,
+            "det_is_square": false,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "B_sigma": {
+            "symmetric": true,
+            "rank_mod_p": 4,
+            "det_mod_p": 1,
+            "det_is_square": true,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        },
+        "s=2": {
+          "B": {
+            "symmetric": false,
+            "rank_mod_p": 4,
+            "det_mod_p": 2,
+            "det_is_square": false,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "B_sigma": {
+            "symmetric": true,
+            "rank_mod_p": 4,
+            "det_mod_p": 1,
+            "det_is_square": true,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "units": 36,
+      "weight_check": {
+        "w0_zero": true,
+        "positive_offzero": true,
+        "symmetric": true,
+        "subadditive": true,
+        "H1_left_ideal_constant": true,
+        "H2_average_over_left_ideal_values": [
+          1.0
+        ],
+        "values": [
+          0.0,
+          0.75,
+          1.0,
+          1.5
+        ]
+      },
+      "weight_left_right_equal": true,
+      "weight_distribution": {
+        "0.0": 1,
+        "0.75": 4,
+        "1.0": 72,
+        "1.5": 4
+      },
+      "gray_obstruction": {
+        "sum_nonzero_w": 81.0,
+        "candidates": [
+          {
+            "D": 4,
+            "sum_nonzero_wt": 324,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 6,
+            "weight_values_integral": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "D": 8,
+            "sum_nonzero_wt": 648,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 12,
+            "weight_values_integral": [
+              6,
+              8,
+              12
+            ]
+          },
+          {
+            "D": 12,
+            "sum_nonzero_wt": 972,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 18,
+            "weight_values_integral": [
+              9,
+              12,
+              18
+            ]
+          },
+          {
+            "D": 16,
+            "sum_nonzero_wt": 1296,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 24,
+            "weight_values_integral": [
+              12,
+              16,
+              24
+            ]
+          },
+          {
+            "D": 20,
+            "sum_nonzero_wt": 1620,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 30,
+            "weight_values_integral": [
+              15,
+              20,
+              30
+            ]
+          },
+          {
+            "D": 24,
+            "sum_nonzero_wt": 1944,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 36,
+            "weight_values_integral": [
+              18,
+              24,
+              36
+            ]
+          },
+          {
+            "D": 28,
+            "sum_nonzero_wt": 2268,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 42,
+            "weight_values_integral": [
+              21,
+              28,
+              42
+            ]
+          },
+          {
+            "D": 32,
+            "sum_nonzero_wt": 2592,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 48,
+            "weight_values_integral": [
+              24,
+              32,
+              48
+            ]
+          },
+          {
+            "D": 36,
+            "sum_nonzero_wt": 2916,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 54,
+            "weight_values_integral": [
+              27,
+              36,
+              54
+            ]
+          },
+          {
+            "D": 40,
+            "sum_nonzero_wt": 3240,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 60,
+            "weight_values_integral": [
+              30,
+              40,
+              60
+            ]
+          },
+          {
+            "D": 44,
+            "sum_nonzero_wt": 3564,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 66,
+            "weight_values_integral": [
+              33,
+              44,
+              66
+            ]
+          },
+          {
+            "D": 48,
+            "sum_nonzero_wt": 3888,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 72,
+            "weight_values_integral": [
+              36,
+              48,
+              72
+            ]
+          },
+          {
+            "D": 52,
+            "sum_nonzero_wt": 4212,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 78,
+            "weight_values_integral": [
+              39,
+              52,
+              78
+            ]
+          },
+          {
+            "D": 56,
+            "sum_nonzero_wt": 4536,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 84,
+            "weight_values_integral": [
+              42,
+              56,
+              84
+            ]
+          },
+          {
+            "D": 60,
+            "sum_nonzero_wt": 4860,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 90,
+            "weight_values_integral": [
+              45,
+              60,
+              90
+            ]
+          }
+        ],
+        "any_D_passes_averaging": true
+      }
+    },
+    "c=1": {
+      "frobenius": {
+        "F1_eps_left_nondeg": true,
+        "F1_eps_right_nondeg": true,
+        "F1_is_frobenius": true,
+        "F2": {
+          "s=1": {
+            "anti_automorphism": true,
+            "bijective": true,
+            "eps_invariant": true
+          },
+          "s=2": {
+            "anti_automorphism": true,
+            "bijective": true,
+            "eps_invariant": true
+          }
+        }
+      },
+      "grams": {
+        "s=1": {
+          "B": {
+            "symmetric": true,
+            "rank_mod_p": 4,
+            "det_mod_p": 1,
+            "det_is_square": true,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "B_sigma": {
+            "symmetric": true,
+            "rank_mod_p": 4,
+            "det_mod_p": 1,
+            "det_is_square": true,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        },
+        "s=2": {
+          "B": {
+            "symmetric": true,
+            "rank_mod_p": 4,
+            "det_mod_p": 1,
+            "det_is_square": true,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "B_sigma": {
+            "symmetric": true,
+            "rank_mod_p": 4,
+            "det_mod_p": 1,
+            "det_is_square": true,
+            "gram": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "units": 36,
+      "weight_check": {
+        "w0_zero": true,
+        "positive_offzero": true,
+        "symmetric": true,
+        "subadditive": true,
+        "H1_left_ideal_constant": true,
+        "H2_average_over_left_ideal_values": [
+          1.0
+        ],
+        "values": [
+          0.0,
+          0.75,
+          1.0,
+          1.5
+        ]
+      },
+      "weight_left_right_equal": true,
+      "weight_distribution": {
+        "0.0": 1,
+        "0.75": 4,
+        "1.0": 72,
+        "1.5": 4
+      },
+      "gray_obstruction": {
+        "sum_nonzero_w": 81.0,
+        "candidates": [
+          {
+            "D": 4,
+            "sum_nonzero_wt": 324,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 6,
+            "weight_values_integral": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "D": 8,
+            "sum_nonzero_wt": 648,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 12,
+            "weight_values_integral": [
+              6,
+              8,
+              12
+            ]
+          },
+          {
+            "D": 12,
+            "sum_nonzero_wt": 972,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 18,
+            "weight_values_integral": [
+              9,
+              12,
+              18
+            ]
+          },
+          {
+            "D": 16,
+            "sum_nonzero_wt": 1296,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 24,
+            "weight_values_integral": [
+              12,
+              16,
+              24
+            ]
+          },
+          {
+            "D": 20,
+            "sum_nonzero_wt": 1620,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 30,
+            "weight_values_integral": [
+              15,
+              20,
+              30
+            ]
+          },
+          {
+            "D": 24,
+            "sum_nonzero_wt": 1944,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 36,
+            "weight_values_integral": [
+              18,
+              24,
+              36
+            ]
+          },
+          {
+            "D": 28,
+            "sum_nonzero_wt": 2268,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 42,
+            "weight_values_integral": [
+              21,
+              28,
+              42
+            ]
+          },
+          {
+            "D": 32,
+            "sum_nonzero_wt": 2592,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 48,
+            "weight_values_integral": [
+              24,
+              32,
+              48
+            ]
+          },
+          {
+            "D": 36,
+            "sum_nonzero_wt": 2916,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 54,
+            "weight_values_integral": [
+              27,
+              36,
+              54
+            ]
+          },
+          {
+            "D": 40,
+            "sum_nonzero_wt": 3240,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 60,
+            "weight_values_integral": [
+              30,
+              40,
+              60
+            ]
+          },
+          {
+            "D": 44,
+            "sum_nonzero_wt": 3564,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 66,
+            "weight_values_integral": [
+              33,
+              44,
+              66
+            ]
+          },
+          {
+            "D": 48,
+            "sum_nonzero_wt": 3888,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 72,
+            "weight_values_integral": [
+              36,
+              48,
+              72
+            ]
+          },
+          {
+            "D": 52,
+            "sum_nonzero_wt": 4212,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 78,
+            "weight_values_integral": [
+              39,
+              52,
+              78
+            ]
+          },
+          {
+            "D": 56,
+            "sum_nonzero_wt": 4536,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 84,
+            "weight_values_integral": [
+              42,
+              56,
+              84
+            ]
+          },
+          {
+            "D": 60,
+            "sum_nonzero_wt": 4860,
+            "block": 54,
+            "divisible": true,
+            "L_eff": 90,
+            "weight_values_integral": [
+              45,
+              60,
+              90
+            ]
+          }
+        ],
+        "any_D_passes_averaging": true
+      }
+    }
+  },
+  "submodules": [
+    {
+      "c": 2,
+      "m": 1,
+      "n": 4,
+      "submodules": 11,
+      "params": {
+        "dim=2": {
+          "0.75": 1,
+          "1.0": 6
+        },
+        "dim=1": {
+          "1.5": 2
+        },
+        "dim=3": {
+          "0.75": 2
+        }
+      }
+    },
+    {
+      "c": 2,
+      "m": 2,
+      "n": 8,
+      "submodules": 959,
+      "params": {
+        "dim=2": {
+          "0.75": 2,
+          "1.0": 12,
+          "1.5": 40,
+          "2.0": 36
+        },
+        "dim=4": {
+          "0.75": 71,
+          "1.5": 136,
+          "1.0": 204
+        },
+        "dim=1": {
+          "1.5": 4,
+          "3.0": 4
+        },
+        "dim=3": {
+          "1.5": 112,
+          "1.0": 48,
+          "0.75": 16
+        },
+        "dim=6": {
+          "0.75": 54,
+          "1.0": 36
+        },
+        "dim=5": {
+          "0.75": 92,
+          "1.5": 24,
+          "1.0": 60
+        },
+        "dim=7": {
+          "0.75": 8
+        }
+      }
+    },
+    {
+      "c": 1,
+      "m": 1,
+      "n": 4,
+      "submodules": 7,
+      "params": {
+        "dim=2": {
+          "0.75": 1,
+          "1.0": 2
+        },
+        "dim=1": {
+          "1.5": 2
+        },
+        "dim=3": {
+          "0.75": 2
+        }
+      }
+    },
+    {
+      "c": 1,
+      "m": 2,
+      "n": 8,
+      "submodules": 527,
+      "params": {
+        "dim=2": {
+          "0.75": 2,
+          "1.0": 4,
+          "1.5": 24,
+          "2.0": 12
+        },
+        "dim=4": {
+          "0.75": 47,
+          "1.5": 112,
+          "1.0": 44
+        },
+        "dim=1": {
+          "1.5": 4,
+          "3.0": 4
+        },
+        "dim=3": {
+          "0.75": 16,
+          "1.5": 80,
+          "1.0": 16
+        },
+        "dim=6": {
+          "0.75": 30,
+          "1.0": 12
+        },
+        "dim=5": {
+          "0.75": 60,
+          "1.5": 24,
+          "1.0": 28
+        },
+        "dim=7": {
+          "0.75": 8
+        }
+      }
+    }
+  ],
+  "seconds": 88.9
+}

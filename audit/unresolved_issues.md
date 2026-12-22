@@ -46,3 +46,19 @@ Severity: **H** = affects a claim or a publication decision; **M** = affects com
 | S3-6 | L | Earlier twisted-vs-untwisted quantum difference ([[8,4,2]]_3) was a coordinate artefact; resolved by robustness run. | CLOSED (artefact) |
 | S3-7 | L | Local git branch had been reset to the base commit in this session's sandbox; restored to origin e9c0437 (`git reset --mixed`), working tree verified; no content lost (backup in /tmp). | CLOSED |
 | S3-8 | L | Virtual environment was missing in this sandbox; recreated (numpy 2.4.6, pytest 9.2.0) at /home/user/.venv-research. | CLOSED |
+
+## Phase 7 additions (session 3)
+| ID | Sev | Issue | Status |
+|---|---|---|---|
+| P7-1 | H | Intrinsic pairing B is not symmetric for c=−1 (k=2); Euclidean CSS needs B_σ. Resolved by σ-form; the intrinsic module duality is still valid (A(N)=N^B). | RESOLVED (proof + computation) |
+| P7-2 | H | Homogeneous weight of R^m is not invariant under non-monomial GL_2(R). Distances are invariant only under monomial equivalence. | OPEN as a limitation (computed counterexample) |
+| P7-3 | H | No quantum CSS code from an F_3-linear homogeneous Gray isometry (Theorem Q) for t≥2 (all m) and t=1 (m≤6). | Proved (t≥2), computed (t=1); non-additive isometries and non-Euclidean CSS not covered |
+| P7-4 | H | Gray isometry R → F_3^18 (scale 12) exists and is verified; its image is not Euclidean-dual compatible (dimension). | RESOLVED (computed + dimension proof) |
+| P7-5 | M | Homogeneous H1/H2/subadditivity verified for R only; general Honold-type theorem cited, not re-verified. | OPEN [L-unv] |
+| P7-6 | M | Joshi et al. Theorem 15 (φ(C^{R⊥})=φ(C)^{R⊥}) not verified; their proof is terse. | OPEN |
+| P7-7 | M | Novelty: all ingredients overlap with cited literature (Joshi 2026; Prakash et al. 2023/2025; Greferath–Schmidt-type Gray maps; MDPI 2026 Frobenius Gray map). Full texts not read except Joshi. | OPEN — gate NOT passed |
+| P7-8 | M | CSS theorem (CRSS 1998 Thm 6) cited from memory, not re-checked. | OPEN [L-unv] |
+| P7-9 | L | General k ≥ 3 for the asymmetry of B (c=−1) not computed; only k=2 verified. | OPEN |
+| P7-10 | L | Hermitian dual of the twisted family not treated. | OPEN |
+| P7-11 | L | Submodule generators not saved; only (dim, d_h) statistics. | OPEN |
+| P7-12 | L | Bugs caught in this phase: H1 check on whole ideals (fixed); verify script convention v·T vs T·v (fixed); earlier intrinsic double-annihilator 13/959 (superseded). | CLOSED |

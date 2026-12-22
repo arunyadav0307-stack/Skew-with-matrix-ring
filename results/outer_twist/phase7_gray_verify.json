@@ -1,0 +1,306 @@
+{
+  "description": "Phase 7 verification of Gray isometry, weight invariance, MacWilliams m<=6, dual test",
+  "gray_isometry": {
+    "c=2": {
+      "T": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "G": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "rank_T_mod3": 4,
+      "rank_G_mod3": 4,
+      "image_size": 81,
+      "weight_identity_exact_all_81": true,
+      "min_hamming_nonzero": 9,
+      "expected_min": 9.0,
+      "image_length": 18,
+      "image_dim": 4,
+      "Euclidean_dual_dim_of_image": 14
+    },
+    "c=1": {
+      "T": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "G": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "rank_T_mod3": 4,
+      "rank_G_mod3": 4,
+      "image_size": 81,
+      "weight_identity_exact_all_81": true,
+      "min_hamming_nonzero": 9,
+      "expected_min": 9.0,
+      "image_length": 18,
+      "image_dim": 4,
+      "Euclidean_dual_dim_of_image": 14
+    }
+  },
+  "macwilliams_Rm": [
+    {
+      "m": 1,
+      "L": 6,
+      "feasible": false
+    },
+    {
+      "m": 2,
+      "L": 12,
+      "feasible": false
+    },
+    {
+      "m": 3,
+      "L": 18,
+      "feasible": false
+    },
+    {
+      "m": 4,
+      "L": 24,
+      "feasible": false
+    },
+    {
+      "m": 5,
+      "L": 30,
+      "feasible": false
+    },
+    {
+      "m": 6,
+      "L": 36,
+      "feasible": false
+    }
+  ],
+  "weight_invariance_GL2": {
+    "c=2": {
+      "a=z": {
+        "weight_preserved_by_right_mult_on_all_pairs": false,
+        "pairs_checked": 6561
+      },
+      "a=u": {
+        "weight_preserved_by_right_mult_on_all_pairs": false,
+        "pairs_checked": 6561
+      },
+      "a=uz": {
+        "weight_preserved_by_right_mult_on_all_pairs": false,
+        "pairs_checked": 6561
+      }
+    },
+    "c=1": {
+      "a=z": {
+        "weight_preserved_by_right_mult_on_all_pairs": false,
+        "pairs_checked": 6561
+      },
+      "a=u": {
+        "weight_preserved_by_right_mult_on_all_pairs": false,
+        "pairs_checked": 6561
+      },
+      "a=uz": {
+        "weight_preserved_by_right_mult_on_all_pairs": false,
+        "pairs_checked": 6561
+      }
+    }
+  },
+  "dual_compatibility": {}
+}

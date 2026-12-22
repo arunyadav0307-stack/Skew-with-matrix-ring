@@ -61,3 +61,5 @@ All notable research-record changes, newest first. Earlier phase history is pres
 - Apparent twist effect in one coordinate choice: artefact.
 
 - Session 3: intrinsic annihilator routine corrected (wrong slot); double annihilator now equals N for all tested submodules. Earlier 13/959 result superseded. Block-invariance and intrinsic results added (computed).
+
+- Session 3, Phase 7: annihilator duality proved (Frobenius lemma, A(N)=N^B, double annihilator, σ-form CSS compatibility); homogeneous weight axioms proved, H1/H2 computed; explicit F_3-linear Gray isometry R → F_3^18 (scale 12) verified; Theorem Q no-go for homogeneous Gray CSS codes; Joshi et al. 2026 read and compared; novelty gate not passed; 13 new tests (25 total passing). Scripts: phase7_weight_gray.py, phase7_gray_search_t3.py, phase7_gray_iso_t3.py, phase7_gray_obstruction.py, phase7_gray_macwilliams_Rm.py, phase7_gray_verify.py.

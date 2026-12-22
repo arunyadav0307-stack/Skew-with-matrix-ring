@@ -45,3 +45,15 @@ Last update: 2026-12-21.
 - `computations/python/outer_twist_block.py` → `results/outer_twist/block_invariance.json` (exit 0). Symbol min distance is preserved under right multiplication by diagonal units (959/959), not under [[1,z],[0,1]] (1 → 2). Symbol weight is therefore not GL_2(R)-invariant and is not adopted as the intrinsic metric.
 - `computations/python/outer_twist_intrinsic.py` → `results/outer_twist/intrinsic.json` (exit 0). **Correction:** the earlier report of a twisted double-annihilator failure (13/959) was a bug in the annihilator routine (wrong slot). After the fix, A(A(N)) = N for all tested submodules: 11/11 (m=1,c=2), 7/7 (m=1,c=1), 959/959 (m=2,c=2), 527/527 (m=2,c=1). Dual-containing counts m=2: 35 (both c). Computed, not proven; the paper-level argument is needed before use.
 - Homogeneous weight (Honold-type, χ = exp(2πi ε/p)): γ = 1, H1 holds for both c. Not yet verified as a metric on R^m; the Gray map is not started.
+
+## Session 3 — Phase 7 (homogeneous weight, Gray map, quantum no-go, novelty gate)
+
+- Step 1 (annihilator duality): `mathematics/proofs/annihilator_duality.md` — Frobenius lemma, A(N)=N^B, double annihilator, dimension, CSS compatibility via B_σ. Proved. Intrinsic B asymmetric for c=−1 (k=2).
+- Step 2 (homogeneous weight): `mathematics/proofs/homogeneous_weight_gray.md` — definition, proved axioms (w(0)=0, unit invariance, positivity, symmetry), computed H1/H2/subadditivity. Not GL_m(R)-invariant (computed).
+- Step 3 (Gray map): explicit F_3-linear isometry R → F_3^18 with wt_H = 12·w, exact on all 81 elements, both c (`phase7_gray_iso_t3.py`, `phase7_gray_verify.py`). Averaging obstruction proved (D=4t, L=6tm). Scale t=1 excluded by MacWilliams for m ≤ 6; t=2 excluded at m=1.
+- Step 4 (classical codes): submodule (dim, d_h) statistics for m=1,2; supports identical for c=±1; no invariant advantage.
+- Step 5 (quantum): Theorem Q no-go for F_3-linear homogeneous Gray CSS codes (t≥2 all m; t=1 m≤6). Phase 5 M-coordinate codes remain valid but coordinate-dependent.
+- Step 6 (Joshi et al. 2026): full text read; comparison table in `literature/novelty_gate_phase7.md`. Untwisted family = their setting (Theorem R). Theorem 15 not verified.
+- Step 7 (novelty gate): NOT PASSED. Label: POTENTIAL NOVELTY NOT ESTABLISHED. Directions ranked; recommended A (general Frobenius-ring Gray/CSS no-go and characterization). No manuscript.
+- Bugs caught and corrected: H1 check (ideal-wide instead of generator-only); verify script convention; earlier intrinsic double-annihilator failure (superseded).
+- Tests: `pytest computations/tests` → 25 passed.
