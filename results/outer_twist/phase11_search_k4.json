@@ -1,0 +1,116 @@
+{
+  "description": "Phase 11 d>=2 search, (p,k,m)=(3,4,1), frames sampled",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "ideals": [
+    {
+      "index": 0,
+      "dimN": 4,
+      "k_quantum": 0,
+      "frames_tested": 150,
+      "valid_frames": 0,
+      "best_distance_found": null,
+      "frames_with_d_ge_2": 0
+    },
+    {
+      "index": 1,
+      "dimN": 6,
+      "k_quantum": 4,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 60
+    },
+    {
+      "index": 2,
+      "dimN": 6,
+      "k_quantum": 4,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 57
+    },
+    {
+      "index": 3,
+      "dimN": 6,
+      "k_quantum": 4,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 50
+    },
+    {
+      "index": 4,
+      "dimN": 6,
+      "k_quantum": 4,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 48
+    },
+    {
+      "index": 5,
+      "dimN": 6,
+      "k_quantum": 4,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 58
+    },
+    {
+      "index": 6,
+      "dimN": 6,
+      "k_quantum": 4,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 62
+    },
+    {
+      "index": 7,
+      "dimN": 6,
+      "k_quantum": 4,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 46
+    },
+    {
+      "index": 8,
+      "dimN": 5,
+      "k_quantum": 2,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 122
+    },
+    {
+      "index": 9,
+      "dimN": 5,
+      "k_quantum": 2,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 2,
+      "frames_with_d_ge_2": 116
+    },
+    {
+      "index": 10,
+      "dimN": 7,
+      "k_quantum": 6,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 1,
+      "frames_with_d_ge_2": 0
+    },
+    {
+      "index": 11,
+      "dimN": 7,
+      "k_quantum": 6,
+      "frames_tested": 150,
+      "valid_frames": 150,
+      "best_distance_found": 1,
+      "frames_with_d_ge_2": 0
+    }
+  ]
+}

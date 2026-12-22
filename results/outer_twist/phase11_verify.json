@@ -1,0 +1,225 @@
+{
+  "description": "Phase 11 independent verification of frame CSS codes",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "codes": [
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "n": 4,
+      "dimN": 3,
+      "frame": [
+        [
+          0,
+          1,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          3,
+          0
+        ]
+      ],
+      "recomputed": {
+        "dimC": 3,
+        "dimCperp": 1,
+        "CperpSubsetC": true,
+        "dimS": 2,
+        "k": 2,
+        "d": 2,
+        "normalizer_size": 15625,
+        "method": "full symplectic enumeration"
+      },
+      "predicted_k": 2,
+      "predicted_d": 2,
+      "consistent": true
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "n": 6,
+      "dimN": 4,
+      "frame": [
+        [
+          1,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "recomputed": {
+        "dimC": 4,
+        "dimCperp": 2,
+        "CperpSubsetC": true,
+        "dimS": 4,
+        "k": 2,
+        "d": 2,
+        "normalizer_size": 6561,
+        "method": "full symplectic enumeration"
+      },
+      "predicted_k": 2,
+      "predicted_d": 2,
+      "consistent": true
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "n": 8,
+      "dimN": 6,
+      "frame": [
+        [
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          1,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2
+        ]
+      ],
+      "recomputed": {
+        "dimC": 6,
+        "dimCperp": 2,
+        "CperpSubsetC": true,
+        "dimS": 4,
+        "k": 4,
+        "d": 2,
+        "method": "normalizer X(a)Z(b), a,b in C (exact)"
+      },
+      "predicted_k": 4,
+      "predicted_d": 2,
+      "consistent": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Phase 11 corrections and clarifications (to Phases 6, 10)
+1. **Phase 10 d=1 statement.** The Phase 10 "all candidates have d=1" is correct for the identity-frame / standard-coordinate construction C1=N, C2=ΠN. It is NOT a statement about all admissible CSS codes from the same ideals. Phase 11 shows frame-optimised codes reach d=2 (e.g., [[4,2,2]]_5 with C=MN, verified).
+2. **Phase 6 [[4,2,2]]_5.** Verified valid in Phase 11 by an independent symplectic-normalizer computation; the Phase 6 entry is not an artifact. The Phase 6 quantum table depends on the frame M found by its greedy search; it is one frame, not the frame-optimum.
+3. **Phase 10 Task 4 wording.** Phase 10 wrote "Coordinate dependence ... Phase 6 used M-coordinates". Phase 11 makes this precise: the codes differ by a non-monomial F_p-isometry M with M^TM=Π, and distance depends on the frame up to monomial maps.
