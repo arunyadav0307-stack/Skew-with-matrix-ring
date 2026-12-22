@@ -2,6 +2,33 @@
 
 All notable research-record changes, newest first. Earlier phase history is preserved; nothing is deleted.
 
+## [phase-16-final-report] — session 3 closure
+### Added
+- `audit/session3_final_report.md` (15-section Session 3 final report; status POTENTIAL NOVELTY NOT ESTABLISHED; decision OPEN - ADDITIONAL MATHEMATICS REQUIRED).
+- `audit/session3_claims_register.md` (39 claims with status labels, evidence, scope, limitation).
+- `audit/phase16_enumeration_audit.md` (answers to the six enumerator-audit questions; coverage table; limitations).
+- `audit/phase7_final_report.md` (Phase 7 final report, label POTENTIAL NOVELTY NOT ESTABLISHED).
+- `mathematics/proofs/phase16_theorem_W_scope.md` (Theorem W with the omitted hypothesis F(G) != empty added; Lemma G; scope table; Corollary O2; corrections).
+- Scripts: `computations/python/phase16_audit_inputs.py` (independent matrix-level audit), `phase15_ring_checks.py`, `phase16_gram_lemma.py`.
+- Tests: `computations/tests/test_phase16.py` (7 tests).
+- Results: `results/outer_twist/phase15_ring_checks.json`, `phase16_matrix_audit.json` (12 cases, n <= 8), `phase16_gram_lemma_check.json` (22 inputs).
+
+### Corrected
+- Phase 13 equivalence analysis and independent audit: "multisets coincide" annotated as wrong (sets coincide; multisets differ in five pairs). Original text kept, correction marked in place.
+- Theorem W: hypothesis F(G) != empty stated (satisfied: det G = 1 by Lemma G).
+- Phase 15 "product convention" caveat withdrawn: the enumerated diagonal-action R-submodules are the M_m(R)-left-ideal objects (Corollary O2). The open gap is m = 3 (project size), not the convention.
+- Phase 14 B2 now has a one-line proof; the block-check JSON reproduced byte-for-byte (exhaustive only for (3,2)).
+
+### Verified
+- Phase 15 enumerator outputs for (3,3,2) reproduced byte-for-byte (both twists, summaries and certificates for dims 6, 7).
+- Phase 15 exact counts JSON regenerated identically from committed summaries.
+- Matrix-level audit agrees with C counts for (3,2,1), (3,3,1), (5,2,1), (5,3,1), (3,4,1), (3,2,2), both twists.
+
+### Not completed
+- (3,2,3) (both twists): not completed. Project size m = 3 is not enumerated.
+- Frobenius p = 7, 11, 13, 17, 19: committed output not re-run.
+- Joshi et al. Theorem 15 (k = 2, 3): not verified. Lee-type CSS analysis of the outer twist: OPEN.
+
 ## [phase-15-decision] — 2026-12-22 (session 6)
 ### Added
 - `mathematics/proofs/phase15_exact_gap_336.md` (exact algebra; exhaustive c=-1 search at (3,3,2); generalisation; p mod 4 conjecture).

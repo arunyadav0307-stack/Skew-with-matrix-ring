@@ -144,6 +144,10 @@ equivalent, in the Hamming metric, to a code arising from the c=+1 split constru
   dimension 6, and c=+1 has three dimension-6 dual-containing ideals (Table 3.1 of the audit file).
 * **Dimension hypothesis (EXACT COMPUTATION).** For every tested (p,k,m), the multisets of dimensions of dual-containing
   ideals of c=+1 and c=−1 coincide (Table 3.1 in the audit file), so (S) holds in all tested cases.
+  **[CORRECTED in Phase 16 — the sentence above is wrong as to multisets.]** The SETS of dimensions coincide in every
+  tested case; the MULTISETS (multiplicities) differ in five pairs: (3,4,1), (5,2,2), (3,5,1), (3,6,1), (5,4,1)
+  (exact counts in `results/outer_twist/phase15_exact_counts.json`). Hypothesis (S) as used for the family
+  identity needs only the set equality, which is what is computed; see `audit/session3_final_report.md`.
 * **Counterexample search.** None found. Cases searched: (3,2,1), (5,2,1), (3,3,1), (5,3,1), (3,4,1), (3,2,2).
   Not searched: k ≥ 5 (R_c has 3^{10} elements for (3,5,1); enumeration was not attempted in Phase 13).
 * **General status: OPEN.** The step "R_{+1}^m has a dual-containing ideal of every dimension that R_{−1}^m has" is

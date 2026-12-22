@@ -50,6 +50,9 @@ Tests: `computations/tests/test_phase13.py`.
 
 The dimension multiset of dual-containing ideals is the same for c=+1 and c=−1 in every case tested (for (3,4,1)
 the c=−1 list has the four extra ideals of dimension 6).
+**[CORRECTED in Phase 16 — the sentence above is wrong as to multisets.]** The dimension SETS agree in every tested
+case; the multisets differ in (3,4,1), (5,2,2), (3,5,1), (3,6,1), (5,4,1). See `phase15_exact_counts.json` and
+`audit/session3_final_report.md`, section 8.
 
 ### Discrepancy log (Phase 12)
 

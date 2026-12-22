@@ -1,0 +1,206 @@
+{
+ "description": "Phase 16 exact check of Lemma G-uz and det G = 1 on committed u^t z^i inputs",
+ "n_files": 22,
+ "all_exact": true,
+ "all_det_one": true,
+ "runs": [
+  {
+   "file": "phase15_input_p3_k2_m1_cm1_uz.txt",
+   "p": 3,
+   "k": 2,
+   "m": 1,
+   "n": 4,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k2_m1_cp1_uz.txt",
+   "p": 3,
+   "k": 2,
+   "m": 1,
+   "n": 4,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k2_m2_cm1_uz.txt",
+   "p": 3,
+   "k": 2,
+   "m": 2,
+   "n": 8,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k2_m2_cp1_uz.txt",
+   "p": 3,
+   "k": 2,
+   "m": 2,
+   "n": 8,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k2_m3_cm1_uz.txt",
+   "p": 3,
+   "k": 2,
+   "m": 3,
+   "n": 12,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k2_m3_cp1_uz.txt",
+   "p": 3,
+   "k": 2,
+   "m": 3,
+   "n": 12,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k3_m1_cm1_uz.txt",
+   "p": 3,
+   "k": 3,
+   "m": 1,
+   "n": 6,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k3_m1_cp1_uz.txt",
+   "p": 3,
+   "k": 3,
+   "m": 1,
+   "n": 6,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k3_m2_cm1_uz.txt",
+   "p": 3,
+   "k": 3,
+   "m": 2,
+   "n": 12,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k3_m2_cp1_uz.txt",
+   "p": 3,
+   "k": 3,
+   "m": 2,
+   "n": 12,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k4_m1_cm1_uz.txt",
+   "p": 3,
+   "k": 4,
+   "m": 1,
+   "n": 8,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k4_m1_cp1_uz.txt",
+   "p": 3,
+   "k": 4,
+   "m": 1,
+   "n": 8,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k5_m1_cm1_uz.txt",
+   "p": 3,
+   "k": 5,
+   "m": 1,
+   "n": 10,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k5_m1_cp1_uz.txt",
+   "p": 3,
+   "k": 5,
+   "m": 1,
+   "n": 10,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k6_m1_cm1_uz.txt",
+   "p": 3,
+   "k": 6,
+   "m": 1,
+   "n": 12,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p3_k6_m1_cp1_uz.txt",
+   "p": 3,
+   "k": 6,
+   "m": 1,
+   "n": 12,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p5_k2_m1_cm1_uz.txt",
+   "p": 5,
+   "k": 2,
+   "m": 1,
+   "n": 4,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p5_k2_m1_cp1_uz.txt",
+   "p": 5,
+   "k": 2,
+   "m": 1,
+   "n": 4,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p5_k2_m2_cm1_uz.txt",
+   "p": 5,
+   "k": 2,
+   "m": 2,
+   "n": 8,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p5_k2_m2_cp1_uz.txt",
+   "p": 5,
+   "k": 2,
+   "m": 2,
+   "n": 8,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p5_k3_m1_cm1_uz.txt",
+   "p": 5,
+   "k": 3,
+   "m": 1,
+   "n": 6,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  },
+  {
+   "file": "phase15_input_p5_k3_m1_cp1_uz.txt",
+   "p": 5,
+   "k": 3,
+   "m": 1,
+   "n": 6,
+   "G_equals_I_m_x_I_2_x_Jk": true,
+   "det_mod_p": 1
+  }
+ ]
+}

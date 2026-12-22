@@ -73,3 +73,13 @@ Last update: 2026-12-21.
 - Corrections: Phase 13 "multisets coincide" claim is wrong (dimension sets coincide); recorded in audit/phase15_final_research_decision.md.
 - Tests: full suite 56 passed (computations/tests).
 - Not completed: full-lattice (3,2,3) c=+-1; Python cross-check (3,2,2); (5,3,2) c=-1; (3,3,3).
+
+## Session 3 — Phase 16 (final audit and report)
+
+- Repository: local branch reset (mixed) to origin 6aa841b; tree verified byte-identical to the remote before reset; backup /tmp/phase16_worktree_backup.tgz.
+- Enumerator audit (`audit/phase16_enumeration_audit.md`): completeness, RREF dedup, ring action, dual test direction (N^B ⊆ N), Gram basis: verified; header comment of phase15_enum.c is wrong (code correct).
+- Independent matrix-level audit (`phase16_audit_inputs.py`): 12 cases with n <= 8 agree with C counts; N^B left-submodule and double-annihilator checks: 0 failures.
+- Theorem W corrected (hypothesis F(G) != empty; satisfied by Lemma G, det G = 1); scope separated (`mathematics/proofs/phase16_theorem_W_scope.md`).
+- Phase 15 caveat resolved: diagonal-action R-submodules = M_m(R)-left ideals (Corollary O2); project size m = 3 not enumerated.
+- Final: `audit/session3_final_report.md`, `audit/session3_claims_register.md`, `audit/phase7_final_report.md`.
+- Decision: OPEN — ADDITIONAL MATHEMATICS REQUIRED (Lee/Gray-type route and m = 3 open). Status label: POTENTIAL NOVELTY NOT ESTABLISHED.
