@@ -1,0 +1,1225 @@
+{
+  "description": "Phase 10 audit of sigma form",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 2,
+      "c": 1,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "c": 1,
+      "s": 2,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "c": 2,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "c": 2,
+      "s": 2,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 1,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 1,
+      "s": 4,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 4,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 4,
+      "s": 4,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 4,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 1,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 1,
+      "s": 2,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 2,
+      "is_square_det": false,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 2,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 2,
+      "s": 2,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 2,
+      "is_square_det": false,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "c": 1,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "c": 1,
+      "s": 4,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 4,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "c": 4,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "c": 4,
+      "s": 4,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 6,
+      "det_mod_p": 4,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "c": 1,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "c": 1,
+      "s": 2,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "c": 2,
+      "s": 1,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "c": 2,
+      "s": 2,
+      "sigma_anti_automorphism": true,
+      "sigma_involution": true,
+      "eps_sigma_invariant": true,
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "det_mod_p": 1,
+      "is_square_det": true,
+      "gram_standard_basis": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "gram_is_identity": false
+    }
+  ]
+}

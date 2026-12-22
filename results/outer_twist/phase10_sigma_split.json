@@ -1,0 +1,74 @@
+{
+  "description": "Phase 10 sigma-dual vs intrinsic-dual splitting census (c=-1, m=1)",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 2,
+      "c": 2,
+      "nontrivial_left_ideals": 11,
+      "sigma_dual_containing": 3,
+      "sigma_dual_containing_nonsplit": 0,
+      "B0_annihilator_dual_containing": 3,
+      "B0_dual_containing_nonsplit": 0,
+      "exhaustive": true
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 4,
+      "nontrivial_left_ideals": 15,
+      "sigma_dual_containing": 3,
+      "sigma_dual_containing_nonsplit": 0,
+      "B0_annihilator_dual_containing": 3,
+      "B0_dual_containing_nonsplit": 0,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 2,
+      "nontrivial_left_ideals": 26,
+      "sigma_dual_containing": 3,
+      "sigma_dual_containing_nonsplit": 0,
+      "B0_annihilator_dual_containing": 11,
+      "B0_dual_containing_nonsplit": 4,
+      "exhaustive": true
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "c": 4,
+      "nontrivial_left_ideals": 38,
+      "sigma_dual_containing": 3,
+      "sigma_dual_containing_nonsplit": 0,
+      "B0_annihilator_dual_containing": 15,
+      "B0_dual_containing_nonsplit": 8,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "c": 2,
+      "nontrivial_left_ideals": 59,
+      "sigma_dual_containing": 12,
+      "sigma_dual_containing_nonsplit": 4,
+      "B0_annihilator_dual_containing": 12,
+      "B0_dual_containing_nonsplit": 4,
+      "exhaustive": true
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "c": 6,
+      "nontrivial_left_ideals": 19,
+      "sigma_dual_containing": 3,
+      "sigma_dual_containing_nonsplit": 0,
+      "B0_annihilator_dual_containing": 3,
+      "B0_dual_containing_nonsplit": 0,
+      "exhaustive": true
+    }
+  ]
+}

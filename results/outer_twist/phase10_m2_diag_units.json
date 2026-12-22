@@ -1,0 +1,37 @@
+{
+  "description": "Phase 10 m=2 diagonal-unit splitting (sampled)",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "result": {
+    "p": 3,
+    "k": 2,
+    "m": 2,
+    "c": 2,
+    "n": 8,
+    "submodules_nontrivial": 959,
+    "nonsplit": 736,
+    "nonsplit_with_split_diagonal_multiple_found_in_sample": 456,
+    "sampled_pairs_per_ideal": 1296,
+    "units": 36,
+    "exhaustive_over_submodules": true,
+    "sampled_over_unit_pairs": false,
+    "note": "exhaustive over diagonal unit pairs (36^2); not found = no diagonal multiple splits",
+    "example_first_found": [
+      {
+        "g1": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "g2": [
+          0,
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}

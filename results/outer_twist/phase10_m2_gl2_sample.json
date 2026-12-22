@@ -1,0 +1,49 @@
+{
+  "description": "Phase 10 m=2 GL_2(R) sampled test for ideals with no diagonal split multiple",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "result": {
+    "p": 3,
+    "k": 2,
+    "m": 2,
+    "c": 2,
+    "nonsplit": 736,
+    "no_diagonal_split_multiple": 280,
+    "gl2_split_found_in_sample": 280,
+    "gl2_samples_per_ideal_cap": 3000,
+    "total_invertible_samples_used": 13944,
+    "sampled": true,
+    "example_gl2": [
+      [
+        [
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ]
+      ]
+    ],
+    "note": "SAMPLED over GL_2(R); not found is not a refutation"
+  }
+}

@@ -1,0 +1,1089 @@
+{
+  "description": "Phase 10 sigma-dual-containing ideals and Euclidean CSS parameters (s=1, standard monomial coordinates)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "runs": [
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "s": 1,
+      "n": 4,
+      "submodules": 9,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 2,
+          "dimNB": 2,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 0.23,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 1,
+      "c": 2,
+      "s": 1,
+      "n": 4,
+      "submodules": 13,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 2,
+          "dimNB": 2,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 0.21,
+      "exhaustive": true
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 1,
+      "s": 1,
+      "n": 4,
+      "submodules": 9,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 2,
+          "dimNB": 2,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 0.32,
+      "exhaustive": true
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 1,
+      "c": 4,
+      "s": 1,
+      "n": 4,
+      "submodules": 17,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 2,
+          "dimNB": 2,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 3,
+          "dimNB": 1,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 0.34,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "s": 1,
+      "n": 6,
+      "submodules": 16,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 2,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 0.48,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "m": 1,
+      "c": 2,
+      "s": 1,
+      "n": 6,
+      "submodules": 28,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 2,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 0.51,
+      "exhaustive": true
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "m": 1,
+      "c": 1,
+      "s": 1,
+      "n": 6,
+      "submodules": 16,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 2,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 5.63,
+      "exhaustive": true
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "m": 1,
+      "c": 4,
+      "s": 1,
+      "n": 6,
+      "submodules": 40,
+      "dual_containing": 3,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 2,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 1,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 5.74,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "m": 1,
+      "c": 1,
+      "s": 1,
+      "n": 8,
+      "submodules": 25,
+      "dual_containing": 8,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 4,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 3.71,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "m": 1,
+      "c": 2,
+      "s": 1,
+      "n": 8,
+      "submodules": 61,
+      "dual_containing": 12,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 4,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 3.97,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 1,
+      "s": 1,
+      "n": 8,
+      "submodules": 529,
+      "dual_containing": 35,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 4,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 15.75,
+      "exhaustive": true
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "m": 2,
+      "c": 2,
+      "s": 1,
+      "n": 8,
+      "submodules": 961,
+      "dual_containing": 35,
+      "quantum_candidates": [
+        {
+          "dimN": 4,
+          "dimNB": 4,
+          "k_quantum": 0,
+          "d": null,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 5,
+          "dimNB": 3,
+          "k_quantum": 2,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 7,
+          "dimNB": 1,
+          "k_quantum": 6,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        },
+        {
+          "dimN": 6,
+          "dimNB": 2,
+          "k_quantum": 4,
+          "d": 1,
+          "C2perp_equals_NB": true,
+          "profile": null
+        }
+      ],
+      "seconds": 27.77,
+      "exhaustive": true
+    }
+  ]
+}
