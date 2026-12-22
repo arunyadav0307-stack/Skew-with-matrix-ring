@@ -1,0 +1,24 @@
+{
+  "description": "Phase 12 m=2 sigma-dual comparison (3,2,2)",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "result": {
+    "p": 3,
+    "k": 2,
+    "m": 2,
+    "n": 8,
+    "frames": 200,
+    "frame_mode": "sampled (same seed)",
+    "nonsplit_dual_containing_c_plus": 0,
+    "nonsplit_dual_containing_c_minus": 0,
+    "dual_containing_c_plus": 35,
+    "dual_containing_c_minus": 35,
+    "keys_union_c_plus": 8,
+    "keys_union_c_minus": 8,
+    "keys_only_c_minus": 0,
+    "keys_only_c_plus": 0,
+    "max_d_c_plus": 2,
+    "max_d_c_minus": 2
+  }
+}

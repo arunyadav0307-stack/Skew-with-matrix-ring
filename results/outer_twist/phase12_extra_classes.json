@@ -1,0 +1,43 @@
+{
+  "description": "Phase 12 extra-class test (3,4,1)",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "result": {
+    "p": 3,
+    "k": 4,
+    "m": 1,
+    "frames": 400,
+    "frame_mode": "sampled (same seed for both c)",
+    "c_plus_ideals": 8,
+    "c_minus_ideals": 12,
+    "union_keys_c_plus": 8,
+    "union_keys_c_minus": 8,
+    "keys_only_in_c_minus": 0,
+    "keys_only_in_c_plus": 0,
+    "extra_c_minus_ideals": {
+      "((1, 0, 0, 0, 1, 1, 0, 0), (0, 1, 0, 0, 0, 1, 0, 0), (0, 0, 1, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 0, 0, 1))": {
+        "keys": 4,
+        "keys_not_in_c_plus": 0,
+        "example_new": []
+      },
+      "((1, 0, 0, 0, 1, 2, 0, 0), (0, 1, 0, 0, 0, 1, 0, 0), (0, 0, 1, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 0, 0, 1))": {
+        "keys": 4,
+        "keys_not_in_c_plus": 0,
+        "example_new": []
+      },
+      "((1, 0, 0, 0, 2, 1, 0, 0), (0, 1, 0, 0, 0, 2, 0, 0), (0, 0, 1, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 0, 0, 1))": {
+        "keys": 4,
+        "keys_not_in_c_plus": 0,
+        "example_new": []
+      },
+      "((1, 0, 0, 0, 2, 2, 0, 0), (0, 1, 0, 0, 0, 2, 0, 0), (0, 0, 1, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 0, 0, 1))": {
+        "keys": 4,
+        "keys_not_in_c_plus": 0,
+        "example_new": []
+      }
+    },
+    "max_d_c_plus": 2,
+    "max_d_c_minus": 2
+  }
+}

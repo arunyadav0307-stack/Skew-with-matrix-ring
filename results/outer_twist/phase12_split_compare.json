@@ -1,0 +1,89 @@
+{
+  "description": "Phase 12 split-ideal comparison c=+1 vs c=-1",
+  "meta": {
+    "python": "3.11.2"
+  },
+  "cases": [
+    {
+      "p": 3,
+      "k": 2,
+      "gram_identical_for_c_pm1": true,
+      "dual_containing_c_plus": 3,
+      "dual_containing_c_minus": 3,
+      "common_ideals_as_subsets": 3,
+      "c_minus_only": 0,
+      "c_plus_only": 0,
+      "c_minus_only_details": [],
+      "all_c_plus_ideals_split": true
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "gram_identical_for_c_pm1": true,
+      "dual_containing_c_plus": 3,
+      "dual_containing_c_minus": 3,
+      "common_ideals_as_subsets": 3,
+      "c_minus_only": 0,
+      "c_plus_only": 0,
+      "c_minus_only_details": [],
+      "all_c_plus_ideals_split": true
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "gram_identical_for_c_pm1": true,
+      "dual_containing_c_plus": 3,
+      "dual_containing_c_minus": 3,
+      "common_ideals_as_subsets": 3,
+      "c_minus_only": 0,
+      "c_plus_only": 0,
+      "c_minus_only_details": [],
+      "all_c_plus_ideals_split": true
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "gram_identical_for_c_pm1": true,
+      "dual_containing_c_plus": 3,
+      "dual_containing_c_minus": 3,
+      "common_ideals_as_subsets": 3,
+      "c_minus_only": 0,
+      "c_plus_only": 0,
+      "c_minus_only_details": [],
+      "all_c_plus_ideals_split": true
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "gram_identical_for_c_pm1": true,
+      "dual_containing_c_plus": 8,
+      "dual_containing_c_minus": 12,
+      "common_ideals_as_subsets": 8,
+      "c_minus_only": 4,
+      "c_plus_only": 0,
+      "c_minus_only_details": [
+        {
+          "dimN": 6,
+          "split": false,
+          "max_distance_sampled": 2
+        },
+        {
+          "dimN": 6,
+          "split": false,
+          "max_distance_sampled": 2
+        },
+        {
+          "dimN": 6,
+          "split": false,
+          "max_distance_sampled": 2
+        },
+        {
+          "dimN": 6,
+          "split": false,
+          "max_distance_sampled": 2
+        }
+      ],
+      "all_c_plus_ideals_split": true
+    }
+  ]
+}
