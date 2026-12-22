@@ -2,6 +2,23 @@
 
 All notable research-record changes, newest first. Earlier phase history is preserved; nothing is deleted.
 
+## [phase-15-decision] — 2026-12-22 (session 6)
+### Added
+- `mathematics/proofs/phase15_exact_gap_336.md` (exact algebra; exhaustive c=-1 search at (3,3,2); generalisation; p mod 4 conjecture).
+- `mathematics/proofs/phase15_independent_verification.md` (C vs Python enumerators; basis invariance; duality symmetry; brute-force certificate).
+- `mathematics/proofs/phase15_claim_G_reassessment.md` (Theorem W re-derived; Corollaries W1-W3; Claim G status).
+- `audit/phase15_final_research_decision.md` (decision and corrections K1-K7; final report items).
+- Scripts: `phase15_ring_export.py`, `phase15_basis_uz.py`, `phase15_enum.c`, `phase15_enum_python.py`, `phase15_generalise.sh`, `phase15_frobenius_c.py`, `phase15_collect.py`, `phase15_verify_certificate.py`; tests `computations/tests/test_phase15.py` (6 tests).
+- Results: `results/outer_twist/phase15_*` (inputs, enumeration summaries, Python cross-check, Frobenius S-values, exact counts JSON, certificate check).
+
+### Key results
+- EXACT COMPUTATION: at (3,3,2), c=-1 has no dual-containing left submodule of dimension 6 or 7; proper dual-containing dimensions {8,9,10,11} with multiplicities {1,8,18,8}; c=+1 identical.
+- Corrections: Phase 13 claim that dimension multisets coincide in every tested case is WRONG (differ at (3,4,1), (5,2,2), (3,5,1), (3,6,1), (5,4,1)); dimension sets coincide.
+- Decision: NO VIABLE CONSTRUCTION FOUND - CLOSE CURRENT LINE (every ring-based CSS code is classical; families depend only on (n, dim N)).
+
+## [phase-14-frobenius] — 2026-12-21 (session 6)
+- c=+1 Frobenius reduction (R_+ = A_k x A_k): `mathematics/proofs/phase14_c1_frobenius.md`; exact S(k,m); (3,3,2) gap for c=+1. Scripts `phase14_*.py`; tests `test_phase14.py` (3). See Phase 15 for the exact c=-1 resolution.
+
 ## [phase-13-audit] — 2026-12-21 (session 6)
 ### Added
 - `mathematics/proofs/phase13_independent_audit.md` (independent audit of Phase 12; exact vs sampled status).

@@ -1,0 +1,20 @@
+{
+ "input": "../../results/outer_twist/phase15_input_p3_k3_m2_cm1.txt",
+ "certificate": "/tmp/p15/cert336m1_cert_dim8.txt",
+ "p": 3,
+ "k": 3,
+ "m": 2,
+ "n": 12,
+ "count": 1,
+ "checked": [
+  {
+   "index": 0,
+   "dim": 8,
+   "left_submodule": true,
+   "perp_size": 81,
+   "perp_dim": 4,
+   "perp_subset_N": true
+  }
+ ],
+ "all_ok": true
+}

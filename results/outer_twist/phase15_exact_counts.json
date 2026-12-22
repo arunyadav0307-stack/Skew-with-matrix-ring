@@ -1,0 +1,1612 @@
+{
+ "cases": {
+  "full_p3_k3_m2_cm1": {
+   "dimension_set_proper": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8,
+    "12": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 2,
+   "maxdim": 12,
+   "n": 12,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 8,
+    "2": 90,
+    "3": 392,
+    "4": 1347,
+    "5": 2192,
+    "6": 3444,
+    "7": 2192,
+    "8": 1347,
+    "9": 392,
+    "10": 90,
+    "11": 8,
+    "12": 1
+   },
+   "total": 11504,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "full_p3_k3_m2_cp1": {
+   "dimension_set_proper": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8,
+    "12": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 2,
+   "maxdim": 12,
+   "n": 12,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 8,
+    "2": 42,
+    "3": 184,
+    "4": 515,
+    "5": 1152,
+    "6": 1972,
+    "7": 1152,
+    "8": 515,
+    "9": 184,
+    "10": 42,
+    "11": 8,
+    "12": 1
+   },
+   "total": 5776,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "full_uzbasis_p3_k3_m2_cm1": {
+   "dimension_set_proper": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8,
+    "12": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 2,
+   "maxdim": 12,
+   "n": 12,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 8,
+    "2": 90,
+    "3": 392,
+    "4": 1347,
+    "5": 2192,
+    "6": 3444,
+    "7": 2192,
+    "8": 1347,
+    "9": 392,
+    "10": 90,
+    "11": 8,
+    "12": 1
+   },
+   "total": 11504,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "full_uzbasis_p3_k3_m2_cp1": {
+   "dimension_set_proper": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8,
+    "12": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 2,
+   "maxdim": 12,
+   "n": 12,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "8": 1,
+    "9": 8,
+    "10": 18,
+    "11": 8
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 8,
+    "2": 42,
+    "3": 184,
+    "4": 515,
+    "5": 1152,
+    "6": 1972,
+    "7": 1152,
+    "8": 515,
+    "9": 184,
+    "10": 42,
+    "11": 8,
+    "12": 1
+   },
+   "total": 5776,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k2_m1_m1": {
+   "dimension_set_proper": [
+    2,
+    3
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 1,
+   "maxdim": 4,
+   "n": 4,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "2": 1,
+    "3": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 2,
+    "4": 1
+   },
+   "total": 13,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k2_m1_p1": {
+   "dimension_set_proper": [
+    2,
+    3
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 1,
+   "maxdim": 4,
+   "n": 4,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "2": 1,
+    "3": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 2,
+    "4": 1
+   },
+   "total": 9,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k2_m2_m1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 8,
+    "6": 18,
+    "7": 8,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 2,
+   "maxdim": 8,
+   "n": 8,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 8,
+    "6": 18,
+    "7": 8
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 8,
+    "2": 90,
+    "3": 176,
+    "4": 411,
+    "5": 176,
+    "6": 90,
+    "7": 8,
+    "8": 1
+   },
+   "total": 961,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k2_m2_p1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 8,
+    "6": 18,
+    "7": 8,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 2,
+   "maxdim": 8,
+   "n": 8,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 8,
+    "6": 18,
+    "7": 8
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 8,
+    "2": 42,
+    "3": 112,
+    "4": 203,
+    "5": 112,
+    "6": 42,
+    "7": 8,
+    "8": 1
+   },
+   "total": 529,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k3_m1_m1": {
+   "dimension_set_proper": [
+    4,
+    5
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 1,
+   "maxdim": 6,
+   "n": 6,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 8,
+    "4": 7,
+    "5": 2,
+    "6": 1
+   },
+   "total": 28,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k3_m1_p1": {
+   "dimension_set_proper": [
+    4,
+    5
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 1,
+   "maxdim": 6,
+   "n": 6,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 3,
+    "5": 2,
+    "6": 1
+   },
+   "total": 16,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k4_m1_m1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 7,
+    "7": 2,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 4,
+   "m": 1,
+   "maxdim": 8,
+   "n": 8,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2,
+    "6": 7,
+    "7": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 8,
+    "4": 25,
+    "5": 8,
+    "6": 7,
+    "7": 2,
+    "8": 1
+   },
+   "total": 61,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k4_m1_p1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 3,
+    "7": 2,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 4,
+   "m": 1,
+   "maxdim": 8,
+   "n": 8,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2,
+    "6": 3,
+    "7": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 5,
+    "5": 4,
+    "6": 3,
+    "7": 2,
+    "8": 1
+   },
+   "total": 25,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k5_m1_m1": {
+   "dimension_set_proper": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 2,
+    "8": 7,
+    "9": 2,
+    "10": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 5,
+   "m": 1,
+   "maxdim": 10,
+   "n": 10,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "6": 1,
+    "7": 2,
+    "8": 7,
+    "9": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 8,
+    "4": 25,
+    "5": 26,
+    "6": 25,
+    "7": 8,
+    "8": 7,
+    "9": 2,
+    "10": 1
+   },
+   "total": 112,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k5_m1_p1": {
+   "dimension_set_proper": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 2,
+    "10": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 5,
+   "m": 1,
+   "maxdim": 10,
+   "n": 10,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 5,
+    "5": 6,
+    "6": 5,
+    "7": 4,
+    "8": 3,
+    "9": 2,
+    "10": 1
+   },
+   "total": 36,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k6_m1_m1": {
+   "dimension_set_proper": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 2,
+    "8": 7,
+    "9": 8,
+    "10": 7,
+    "11": 2,
+    "12": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 6,
+   "m": 1,
+   "maxdim": 12,
+   "n": 12,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "6": 1,
+    "7": 2,
+    "8": 7,
+    "9": 8,
+    "10": 7,
+    "11": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 8,
+    "4": 25,
+    "5": 26,
+    "6": 79,
+    "7": 26,
+    "8": 25,
+    "9": 8,
+    "10": 7,
+    "11": 2,
+    "12": 1
+   },
+   "total": 217,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p3_k6_m1_p1": {
+   "dimension_set_proper": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 4,
+    "10": 3,
+    "11": 2,
+    "12": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 6,
+   "m": 1,
+   "maxdim": 12,
+   "n": 12,
+   "p": 3,
+   "proper_dc_multiplicities": {
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 4,
+    "10": 3,
+    "11": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 5,
+    "5": 6,
+    "6": 7,
+    "7": 6,
+    "8": 5,
+    "9": 4,
+    "10": 3,
+    "11": 2,
+    "12": 1
+   },
+   "total": 49,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k2_m1_m1": {
+   "dimension_set_proper": [
+    2,
+    3
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 1,
+   "maxdim": 4,
+   "n": 4,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "2": 1,
+    "3": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 11,
+    "3": 2,
+    "4": 1
+   },
+   "total": 17,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k2_m1_p1": {
+   "dimension_set_proper": [
+    2,
+    3
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 1,
+   "maxdim": 4,
+   "n": 4,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "2": 1,
+    "3": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 2,
+    "4": 1
+   },
+   "total": 9,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k2_m2_m1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 25,
+    "5": 132,
+    "6": 138,
+    "7": 12,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 2,
+   "maxdim": 8,
+   "n": 8,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "4": 25,
+    "5": 132,
+    "6": 138,
+    "7": 12
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 12,
+    "2": 338,
+    "3": 672,
+    "4": 2523,
+    "5": 672,
+    "6": 338,
+    "7": 12,
+    "8": 1
+   },
+   "total": 4569,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k2_m2_p1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 9,
+    "5": 36,
+    "6": 42,
+    "7": 12,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 2,
+   "m": 2,
+   "maxdim": 8,
+   "n": 8,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "4": 9,
+    "5": 36,
+    "6": 42,
+    "7": 12
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 12,
+    "2": 98,
+    "3": 384,
+    "4": 1035,
+    "5": 384,
+    "6": 98,
+    "7": 12,
+    "8": 1
+   },
+   "total": 2025,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k3_m1_m1": {
+   "dimension_set_proper": [
+    4,
+    5
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 1,
+   "maxdim": 6,
+   "n": 6,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 11,
+    "3": 12,
+    "4": 11,
+    "5": 2,
+    "6": 1
+   },
+   "total": 40,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k3_m1_p1": {
+   "dimension_set_proper": [
+    4,
+    5
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 3,
+   "m": 1,
+   "maxdim": 6,
+   "n": 6,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 3,
+    "5": 2,
+    "6": 1
+   },
+   "total": 16,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k4_m1_m1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 11,
+    "7": 2,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 4,
+   "m": 1,
+   "maxdim": 8,
+   "n": 8,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2,
+    "6": 11,
+    "7": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 11,
+    "3": 12,
+    "4": 61,
+    "5": 12,
+    "6": 11,
+    "7": 2,
+    "8": 1
+   },
+   "total": 113,
+   "twist": "c=-1",
+   "whole_module_dual_containing": 1
+  },
+  "gen_p5_k4_m1_p1": {
+   "dimension_set_proper": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dual_containing_by_dim": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 3,
+    "7": 2,
+    "8": 1
+   },
+   "duality_symmetric_counts": true,
+   "k": 4,
+   "m": 1,
+   "maxdim": 8,
+   "n": 8,
+   "p": 5,
+   "proper_dc_multiplicities": {
+    "4": 1,
+    "5": 2,
+    "6": 3,
+    "7": 2
+   },
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 5,
+    "5": 4,
+    "6": 3,
+    "7": 2,
+    "8": 1
+   },
+   "total": 25,
+   "twist": "c=+1",
+   "whole_module_dual_containing": 1
+  }
+ },
+ "convention": "dual-containing = N^perp subset N (CSS); dim 0 and dim n counted in the per-dim table; 'proper' excludes them",
+ "description": "Phase 15 exact enumeration summaries (C enumerator phase15_enum.c; exhaustive; full lattice unless maxdim<n)",
+ "frobenius_c_plus_reduction_S_values": {
+  "p11_k3_m2": {
+   "S_set": [
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "4": 1,
+    "5": 12
+   }
+  },
+  "p13_k3_m2": {
+   "S_set": [
+    3,
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "3": 4,
+    "4": 27,
+    "5": 14
+   }
+  },
+  "p17_k3_m2": {
+   "S_set": [
+    3,
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "3": 4,
+    "4": 35,
+    "5": 18
+   }
+  },
+  "p19_k3_m2": {
+   "S_set": [
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "4": 1,
+    "5": 20
+   }
+  },
+  "p3_k2_m1": {
+   "S_set": [
+    1
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "1": 1
+   }
+  },
+  "p3_k2_m2": {
+   "S_set": [
+    2,
+    3
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "2": 1,
+    "3": 4
+   }
+  },
+  "p3_k2_m3": {
+   "S_set": [
+    3,
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "3": 5,
+    "4": 25,
+    "5": 13
+   }
+  },
+  "p3_k3_m1": {
+   "S_set": [
+    2
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "2": 1
+   }
+  },
+  "p3_k3_m2": {
+   "S_set": [
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "4": 1,
+    "5": 4
+   }
+  },
+  "p5_k2_m1": {
+   "S_set": [
+    1
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "1": 1
+   }
+  },
+  "p5_k2_m2": {
+   "S_set": [
+    2,
+    3
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "2": 3,
+    "3": 6
+   }
+  },
+  "p5_k2_m3": {
+   "S_set": [
+    3,
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "3": 7,
+    "4": 61,
+    "5": 31
+   }
+  },
+  "p5_k3_m1": {
+   "S_set": [
+    2
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "2": 1
+   }
+  },
+  "p5_k3_m2": {
+   "S_set": [
+    3,
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "3": 4,
+    "4": 11,
+    "5": 6
+   }
+  },
+  "p7_k3_m1": {
+   "S_set": [
+    2
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "2": 1
+   }
+  },
+  "p7_k3_m2": {
+   "S_set": [
+    4,
+    5
+   ],
+   "dual_containing_proper_dim_multiplicities": {
+    "4": 1,
+    "5": 8
+   }
+  }
+ },
+ "python_crosscheck_runs": [
+  {
+   "c": 1,
+   "cyclic": 8,
+   "dual_containing_by_dim": {
+    "2": 1,
+    "3": 2,
+    "4": 1
+   },
+   "k": 2,
+   "m": 1,
+   "n": 4,
+   "p": 3,
+   "seconds": 0.9,
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 2,
+    "4": 1
+   },
+   "total": 9
+  },
+  {
+   "c": 2,
+   "cyclic": 10,
+   "dual_containing_by_dim": {
+    "2": 1,
+    "3": 2,
+    "4": 1
+   },
+   "k": 2,
+   "m": 1,
+   "n": 4,
+   "p": 3,
+   "seconds": 1.1,
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 2,
+    "4": 1
+   },
+   "total": 13
+  },
+  {
+   "c": 1,
+   "cyclic": 15,
+   "dual_containing_by_dim": {
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "k": 3,
+   "m": 1,
+   "n": 6,
+   "p": 3,
+   "seconds": 415.1,
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 3,
+    "5": 2,
+    "6": 1
+   },
+   "total": 16
+  },
+  {
+   "c": 2,
+   "cyclic": 23,
+   "dual_containing_by_dim": {
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "k": 3,
+   "m": 1,
+   "n": 6,
+   "p": 3,
+   "seconds": 451.1,
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 8,
+    "4": 7,
+    "5": 2,
+    "6": 1
+   },
+   "total": 28
+  }
+ ],
+ "twist_comparison": {
+  "p3_k2_m1": {
+   "dimension_multiset_equal": true,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    2,
+    3
+   ],
+   "dims_c_plus": [
+    2,
+    3
+   ],
+   "mult_c_minus": {
+    "2": 1,
+    "3": 2
+   },
+   "mult_c_plus": {
+    "2": 1,
+    "3": 2
+   }
+  },
+  "p3_k2_m2": {
+   "dimension_multiset_equal": true,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dims_c_plus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "mult_c_minus": {
+    "4": 1,
+    "5": 8,
+    "6": 18,
+    "7": 8
+   },
+   "mult_c_plus": {
+    "4": 1,
+    "5": 8,
+    "6": 18,
+    "7": 8
+   }
+  },
+  "p3_k3_m1": {
+   "dimension_multiset_equal": true,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    4,
+    5
+   ],
+   "dims_c_plus": [
+    4,
+    5
+   ],
+   "mult_c_minus": {
+    "4": 1,
+    "5": 2
+   },
+   "mult_c_plus": {
+    "4": 1,
+    "5": 2
+   }
+  },
+  "p3_k3_m2": {
+   "dimension_multiset_equal": true,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dims_c_plus": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "mult_c_minus": {
+    "10": 18,
+    "11": 8,
+    "8": 1,
+    "9": 8
+   },
+   "mult_c_plus": {
+    "10": 18,
+    "11": 8,
+    "8": 1,
+    "9": 8
+   }
+  },
+  "p3_k4_m1": {
+   "dimension_multiset_equal": false,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dims_c_plus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "mult_c_minus": {
+    "4": 1,
+    "5": 2,
+    "6": 7,
+    "7": 2
+   },
+   "mult_c_plus": {
+    "4": 1,
+    "5": 2,
+    "6": 3,
+    "7": 2
+   }
+  },
+  "p3_k5_m1": {
+   "dimension_multiset_equal": false,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "dims_c_plus": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "mult_c_minus": {
+    "6": 1,
+    "7": 2,
+    "8": 7,
+    "9": 2
+   },
+   "mult_c_plus": {
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 2
+   }
+  },
+  "p3_k6_m1": {
+   "dimension_multiset_equal": false,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dims_c_plus": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "mult_c_minus": {
+    "10": 7,
+    "11": 2,
+    "6": 1,
+    "7": 2,
+    "8": 7,
+    "9": 8
+   },
+   "mult_c_plus": {
+    "10": 3,
+    "11": 2,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 4
+   }
+  },
+  "p5_k2_m1": {
+   "dimension_multiset_equal": true,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    2,
+    3
+   ],
+   "dims_c_plus": [
+    2,
+    3
+   ],
+   "mult_c_minus": {
+    "2": 1,
+    "3": 2
+   },
+   "mult_c_plus": {
+    "2": 1,
+    "3": 2
+   }
+  },
+  "p5_k2_m2": {
+   "dimension_multiset_equal": false,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dims_c_plus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "mult_c_minus": {
+    "4": 25,
+    "5": 132,
+    "6": 138,
+    "7": 12
+   },
+   "mult_c_plus": {
+    "4": 9,
+    "5": 36,
+    "6": 42,
+    "7": 12
+   }
+  },
+  "p5_k3_m1": {
+   "dimension_multiset_equal": true,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    4,
+    5
+   ],
+   "dims_c_plus": [
+    4,
+    5
+   ],
+   "mult_c_minus": {
+    "4": 1,
+    "5": 2
+   },
+   "mult_c_plus": {
+    "4": 1,
+    "5": 2
+   }
+  },
+  "p5_k4_m1": {
+   "dimension_multiset_equal": false,
+   "dimension_set_equal": true,
+   "dims_c_minus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "dims_c_plus": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "mult_c_minus": {
+    "4": 1,
+    "5": 2,
+    "6": 11,
+    "7": 2
+   },
+   "mult_c_plus": {
+    "4": 1,
+    "5": 2,
+    "6": 3,
+    "7": 2
+   }
+  }
+ }
+}

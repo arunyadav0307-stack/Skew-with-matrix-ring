@@ -64,3 +64,12 @@ Last update: 2026-12-21.
 - Step 7 (novelty gate): NOT PASSED. Label: POTENTIAL NOVELTY NOT ESTABLISHED. Directions ranked; recommended A (general Frobenius-ring Gray/CSS no-go and characterization). No manuscript.
 - Bugs caught and corrected: H1 check (ideal-wide instead of generator-only); verify script convention; earlier intrinsic double-annihilator failure (superseded).
 - Tests: `pytest computations/tests` → 25 passed.
+
+## Session 6 — Phase 14 and Phase 15
+
+- Phase 14 (commit ffa6da2): c=+1 Frobenius reduction R_+ = A_k x A_k proved; exact S(k,m); (3,3,2) c=+1 gap at dimensions 6,7.
+- Phase 15: exhaustive c=-1 search at (3,3,2): no dual-containing left submodule of dimension 6 or 7 (exact computation). Full lattice counts agree with c=+1 (dims {8,9,10,11}, multiplicities {1,8,18,8}).
+- Phase 15 decision: NO VIABLE CONSTRUCTION FOUND - CLOSE CURRENT LINE. Every ring-based CSS code is a classical Euclidean dual-containing CSS code (Corollary W2); families depend only on (n, dim N).
+- Corrections: Phase 13 "multisets coincide" claim is wrong (dimension sets coincide); recorded in audit/phase15_final_research_decision.md.
+- Tests: full suite 56 passed (computations/tests).
+- Not completed: full-lattice (3,2,3) c=+-1; Python cross-check (3,2,2); (5,3,2) c=-1; (3,3,3).

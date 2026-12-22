@@ -1,0 +1,32 @@
+{
+ "description": "Phase 15 independent Python enumerator (cross-check of phase15_enum.c)",
+ "meta": {
+  "python": "3.11.2"
+ },
+ "runs": [
+  {
+   "p": 3,
+   "k": 3,
+   "m": 1,
+   "c": 2,
+   "n": 6,
+   "total": 28,
+   "cyclic": 23,
+   "submodules_by_dim": {
+    "0": 1,
+    "1": 2,
+    "2": 7,
+    "3": 8,
+    "4": 7,
+    "5": 2,
+    "6": 1
+   },
+   "dual_containing_by_dim": {
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "seconds": 451.1
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "description": "Phase 15: Gram identity for c=+-1 in the z^i u^t basis (exported) and the u^t z^i basis (Phase 12/13 convention)",
+ "cases": {
+  "p3_k2_m1": {
+   "p1": {
+    "file": "phase15_input_p3_k2_m1_cp1_uz.txt",
+    "n": 4
+   },
+   "m1": {
+    "file": "phase15_input_p3_k2_m1_cm1_uz.txt",
+    "n": 4
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": false
+  },
+  "p3_k2_m2": {
+   "p1": {
+    "file": "phase15_input_p3_k2_m2_cp1_uz.txt",
+    "n": 8
+   },
+   "m1": {
+    "file": "phase15_input_p3_k2_m2_cm1_uz.txt",
+    "n": 8
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": false
+  },
+  "p3_k3_m1": {
+   "p1": {
+    "file": "phase15_input_p3_k3_m1_cp1_uz.txt",
+    "n": 6
+   },
+   "m1": {
+    "file": "phase15_input_p3_k3_m1_cm1_uz.txt",
+    "n": 6
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": true
+  },
+  "p3_k3_m2": {
+   "p1": {
+    "file": "phase15_input_p3_k3_m2_cp1_uz.txt",
+    "n": 12
+   },
+   "m1": {
+    "file": "phase15_input_p3_k3_m2_cm1_uz.txt",
+    "n": 12
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": true
+  },
+  "p3_k4_m1": {
+   "p1": {
+    "file": "phase15_input_p3_k4_m1_cp1_uz.txt",
+    "n": 8
+   },
+   "m1": {
+    "file": "phase15_input_p3_k4_m1_cm1_uz.txt",
+    "n": 8
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": false
+  },
+  "p5_k2_m1": {
+   "p1": {
+    "file": "phase15_input_p5_k2_m1_cp1_uz.txt",
+    "n": 4
+   },
+   "m1": {
+    "file": "phase15_input_p5_k2_m1_cm1_uz.txt",
+    "n": 4
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": false
+  },
+  "p5_k2_m2": {
+   "p1": {
+    "file": "phase15_input_p5_k2_m2_cp1_uz.txt",
+    "n": 8
+   },
+   "m1": {
+    "file": "phase15_input_p5_k2_m2_cm1_uz.txt",
+    "n": 8
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": false
+  },
+  "p5_k3_m1": {
+   "p1": {
+    "file": "phase15_input_p5_k3_m1_cp1_uz.txt",
+    "n": 6
+   },
+   "m1": {
+    "file": "phase15_input_p5_k3_m1_cm1_uz.txt",
+    "n": 6
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": true
+  },
+  "p3_k5_m1": {
+   "p1": {
+    "file": "phase15_input_p3_k5_m1_cp1_uz.txt",
+    "n": 10
+   },
+   "m1": {
+    "file": "phase15_input_p3_k5_m1_cm1_uz.txt",
+    "n": 10
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": true
+  },
+  "p3_k6_m1": {
+   "p1": {
+    "file": "phase15_input_p3_k6_m1_cp1_uz.txt",
+    "n": 12
+   },
+   "m1": {
+    "file": "phase15_input_p3_k6_m1_cm1_uz.txt",
+    "n": 12
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": false
+  },
+  "p3_k2_m3": {
+   "p1": {
+    "file": "phase15_input_p3_k2_m3_cp1_uz.txt",
+    "n": 12
+   },
+   "m1": {
+    "file": "phase15_input_p3_k2_m3_cm1_uz.txt",
+    "n": 12
+   },
+   "gram_uz_identical_c_plus_minus_1": true,
+   "gram_zu_identical_c_plus_minus_1": false
+  }
+ }
+}

@@ -1,0 +1,11 @@
+convention: dual-containing means N^perp subset N (CSS). dim 0 counted, dim n (whole module) counted when N^perp=0.
+p=3 k=4 m=1 n=8 maxdim=8 total_submodules_dim<=maxdim=61 cyclic=48
+dim 0: submodules 1 dual_containing 0
+dim 1: submodules 2 dual_containing 0
+dim 2: submodules 7 dual_containing 0
+dim 3: submodules 8 dual_containing 0
+dim 4: submodules 25 dual_containing 1
+dim 5: submodules 8 dual_containing 2
+dim 6: submodules 7 dual_containing 7
+dim 7: submodules 2 dual_containing 2
+dim 8: submodules 1 dual_containing 1
