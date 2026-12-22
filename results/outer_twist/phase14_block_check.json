@@ -1,0 +1,30 @@
+{
+ "p3_k2": {
+  "idempotents_ok": true,
+  "pairs": 6561,
+  "B1_e_f_orthogonal_pass": 6561,
+  "B2_e_form_half_epsA_phi_pass": 6561,
+  "note": "B2: B(ea,eb)=(1/2) eps_A(phi(a)phi(b)), phi(z)=1; random subset for larger cases"
+ },
+ "p3_k3": {
+  "idempotents_ok": true,
+  "pairs": 43740,
+  "B1_e_f_orthogonal_pass": 43740,
+  "B2_e_form_half_epsA_phi_pass": 43740,
+  "note": "B2: B(ea,eb)=(1/2) eps_A(phi(a)phi(b)), phi(z)=1; random subset for larger cases"
+ },
+ "p5_k2": {
+  "idempotents_ok": true,
+  "pairs": 37500,
+  "B1_e_f_orthogonal_pass": 37500,
+  "B2_e_form_half_epsA_phi_pass": 37500,
+  "note": "B2: B(ea,eb)=(1/2) eps_A(phi(a)phi(b)), phi(z)=1; random subset for larger cases"
+ },
+ "p5_k3": {
+  "idempotents_ok": true,
+  "pairs": 60000,
+  "B1_e_f_orthogonal_pass": 60000,
+  "B2_e_form_half_epsA_phi_pass": 60000,
+  "note": "B2: B(ea,eb)=(1/2) eps_A(phi(a)phi(b)), phi(z)=1; random subset for larger cases"
+ }
+}
