@@ -18,7 +18,7 @@ Since c² = 1 and i+i' even forces c^{(i+i')t'} = 1, the Gram matrix is **the sa
 
 **1.5 Quantum dimension and distance (COMPUTED, independent).** Phase 11 `phase11_verify.py` recomputed [[4,2,2]]₅, [[6,2,2]]₃, [[8,4,2]]₃ independently (full symplectic normalizer for n ≤ 6; exact X(a)Z(b) enumeration for n = 8). All agreed.
 
-**1.6 Monomial versus non-monomial (PROVED).** Monomial maps (permutations times diagonal units) preserve Hamming weight. A frame change Q ∈ O_n(F_p) preserves the standard form but generally not the weight. For frame-optimisation the relevant equivalence is therefore: (i) monomial equivalence of codes (weight-preserving), and (ii) the O_n(F_p)-orbit of the code. Two codes in the same O_n-orbit are not necessarily monomially equivalent.
+**1.6 Monomial versus non-monomial (remark, consistent with Phase 11 §1).** Monomial maps (permutations times diagonal units) preserve Hamming weight. A frame change Q ∈ O_n(F_p) preserves the standard form but generally not the weight, so frame choice can change d. Equivalence used for classes is monomial equivalence; the O_n(F_p)-orbit is a coarser grouping and is not claimed to be a monomial-equivalence invariant.
 
 ## 2. Fair comparison (Task 2)
 Fixed for both c: F_p, n = 2km, the same form G (identical, §1.1), CSS convention C₁ = C₂ = MN, Hamming metric, monomial equivalence for classes, and the same frame-search procedure (exhaustive for n = 4; SAMPLED for n ≥ 6, using the same random seed for both c — valid because G is identical).
@@ -41,9 +41,9 @@ Quantum dimensions and distance distributions per ideal are in the JSON (`per_id
 
 ## 4. Intrinsic advantage test (Task 4)
 
-**Theorem A (PROVED, reduction).** For m = 1 and any p odd, the split sigma-dual ideals of R₊ and R₋ are the same subsets of F_p^{2k}, with the same Gram G. Proof: the left ideal u^a A e (e = (1+z)/2) equals {u^a x (1+z)/2 : x ∈ A}; since A is commutative, u^a x(1+z)/2 does not depend on the commutation rule of z, and z acts on this subspace by ±1 on each homogeneous layer for either c. The same for u^b A f. Split ideals are sums u^a A e ⊕ u^b A f (Phase 10, proved). Hence the codes from split ideals (with any frame) coincide for c=±1. ∎
+**Proposition A (COMPUTED for tested cases; general proof NOT established).** For m = 1, the split sigma-dual-containing ideals of R₊ and R₋ coincide as subsets of F_p^{2k}, with identical Gram G (`phase12_split_compare.json`: common_ideals_as_subsets = c_plus count for (3,2),(5,2),(3,3),(5,3),(3,4)). Plausible mechanism (not proved here): split ideals are sums of u^a A e and u^b A f, and the Gram and ideal conditions are checked through the same coordinates for both c. A general proof must be given before this is stated as a theorem.
 
-**Theorem B (PROVED).** For c=+1 every left submodule of R₊^m is split: e and f are central in R₊ (z commutes with A), so N = eN ⊕ fN. Hence the twisted construction can differ from the untwisted one only through nonsplit ideals. Corollary: an intrinsic advantage requires a nonsplit σ-dual-containing ideal for c=−1.
+**Theorem B (PROVED).** For c=+1 every left submodule of R₊^m is split: e and f are central in R₊ (z commutes with A), so N = eN ⊕ fN. Hence the twisted construction can differ from the untwisted one only through nonsplit ideals. Corollary (PROVED from the above): an intrinsic advantage requires a nonsplit σ-dual-containing ideal for c=−1.
 
 **COMPUTED consequences.**
 * Nonsplit σ-dual-containing ideals for c=−1 occur only in the computed range at (p,k,m)=(3,4,1): 4 ideals of dimension 6 (`phase12_split_compare.py`). None for (3,2,1), (5,2,1), (3,3,1), (5,3,1), (3,2,2) (exhaustive over ideals).
@@ -60,7 +60,7 @@ Quantum dimensions and distance distributions per ideal are in the JSON (`per_id
 * Overlap at the level of method: frame-based CSS (dual-containing codes with a Euclidean structure) is standard CSS theory.
 
 ## 6. Decision (Task 6)
-1. **Comparative theorem (PROVED):** Theorems A and B: the twisted and untwisted construction differ only on nonsplit ideals; split codes coincide exactly.
+1. **Comparative results:** Theorem B (PROVED): c=+1 has only split ideals, so differences can come only from nonsplit c=−1 ideals. Proposition A (COMPUTED in tested cases, not proved in general): split codes coincide for c=±1.
 2. **Computed tables:** §3 and the JSON files.
 3. **Strongest counterexample to an advantage:** none. The only candidate advantage (nonsplit c=−1 ideals at (3,4,1)) gives no new invariant key on the sampled frames.
 4. **Inequivalent codes:** not classified; invariant tuples recorded.
