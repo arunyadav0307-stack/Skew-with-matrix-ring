@@ -18,6 +18,13 @@ Last update: 2026-12-21.
 | 10 | Manuscript outline and draft | **Not started** (by design; the prompt says not before construction) | — |
 | 11 | Independent mathematical audit | **Preliminary** (issues A1–A8 recorded) | `audit/unresolved_issues.md` |
 
+## Session 7 — Phase 17 (Lee/Gray audit of Joshi et al.)
+- Gray maps, isomorphism to M_3(F_3[u]/u^k) and outer twist verified exactly (`mathematics/proofs/phase17_gray_map_audit.md`).
+- Theorem 15 of Joshi et al. REFUTED at n = 1 (k = 2, 3) under both cyclic-algebra presentations (`mathematics/proofs/phase17_theorem15_verification.md`).
+- Outer twist is not a Gray isometry (exact); length-2 twisted samples inconclusive (`phase17_outer_twist_lee_metric.md`).
+- m = 3: structural reduction proved; n = 1 counts 445 (k = 2) and 5,776 (k = 3); the Phase 15/16 gap (m = 3, n = 2) remains open.
+- Decision: THEOREM 15 CORRECTED OR REFUTED (`audit/phase17_research_decision.md`). No novelty claim.
+
 ## Session 6 — Phase 13 (independent audit, equivalence closure, novelty gate)
 - Phase 12 audited independently (`mathematics/proofs/phase13_independent_audit.md`); discrepancies D1–D4 recorded in `audit/phase13_corrections_phase12.md`.
 - Theorem W (frame-orbit theorem, proved via Witt): frame-optimised CSS family from a dual-containing ideal depends only on (n, dim N). Exact d-maxima computed for n = 4, 6, 8.

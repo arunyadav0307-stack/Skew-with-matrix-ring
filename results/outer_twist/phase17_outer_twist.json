@@ -1,0 +1,362 @@
+{
+ "phase": 17,
+ "task": "outer twist under the Lee/Gray metric",
+ "k2": {
+  "k": 2,
+  "N_symbols": 6,
+  "O1_monomial_structure": {
+   "identity": {
+    "F27_monomial": true,
+    "detail": {}
+   },
+   "c=+1 (Ad P)": {
+    "F27_monomial": false,
+    "detail": {
+     "row_block": 0,
+     "nonzero_blocks": [
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "F27_monomial": false,
+    "detail": {
+     "row_block": 0,
+     "nonzero_blocks": [
+      0,
+      1,
+      2
+     ]
+    }
+   }
+  },
+  "O1_exact_weight_le2": {
+   "identity": {
+    "vectors_checked": 10296,
+    "first_counterexample": null,
+    "isometry_on_weight_le_2": true
+   },
+   "c=+1 (Ad P)": {
+    "vectors_checked": 10296,
+    "first_counterexample": {
+     "y": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "wt_in": 1,
+     "wt_out": 3
+    },
+    "isometry_on_weight_le_2": false
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "vectors_checked": 10296,
+    "first_counterexample": {
+     "y": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "wt_in": 1,
+     "wt_out": 3
+    },
+    "isometry_on_weight_le_2": false
+   }
+  },
+  "O1_sampled_random": {
+   "identity": {
+    "trials": 3000,
+    "weight_changes": 0
+   },
+   "c=+1 (Ad P)": {
+    "trials": 3000,
+    "weight_changes": 898
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "trials": 3000,
+    "weight_changes": 984
+   }
+  },
+  "O2_summary": {
+   "identity": {
+    "dim_histogram": {
+     "0": 47,
+     "12": 5,
+     "15": 3,
+     "18": 30,
+     "24": 3,
+     "30": 4,
+     "33": 1,
+     "36": 57
+    },
+    "min_lee_histogram_when_enumerable": {
+     "1": 4,
+     "2": 1
+    },
+    "num_enumerated": 5,
+    "num_samples": 150
+   },
+   "c=+1 (Ad P)": {
+    "dim_histogram": {
+     "0": 47,
+     "12": 5,
+     "15": 2,
+     "18": 31,
+     "24": 3,
+     "30": 2,
+     "33": 2,
+     "36": 58
+    },
+    "min_lee_histogram_when_enumerable": {
+     "1": 4,
+     "2": 1
+    },
+    "num_enumerated": 5,
+    "num_samples": 150
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "dim_histogram": {
+     "0": 47,
+     "12": 5,
+     "15": 2,
+     "18": 31,
+     "24": 3,
+     "30": 4,
+     "36": 58
+    },
+    "min_lee_histogram_when_enumerable": {
+     "1": 4,
+     "2": 1
+    },
+    "num_enumerated": 5,
+    "num_samples": 150
+   }
+  },
+  "O2_paired_differences_when_enumerable": {
+   "c+1_vs_c-1": 0,
+   "c+1_vs_identity": 0,
+   "c-1_vs_identity": 0
+  }
+ },
+ "k3": {
+  "k": 3,
+  "N_symbols": 9,
+  "O1_monomial_structure": {
+   "identity": {
+    "F27_monomial": true,
+    "detail": {}
+   },
+   "c=+1 (Ad P)": {
+    "F27_monomial": false,
+    "detail": {
+     "row_block": 0,
+     "nonzero_blocks": [
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "F27_monomial": false,
+    "detail": {
+     "row_block": 0,
+     "nonzero_blocks": [
+      0,
+      1,
+      2
+     ]
+    }
+   }
+  },
+  "O1_exact_weight_le2": {
+   "identity": {
+    "vectors_checked": 24570,
+    "first_counterexample": null,
+    "isometry_on_weight_le_2": true
+   },
+   "c=+1 (Ad P)": {
+    "vectors_checked": 24570,
+    "first_counterexample": {
+     "y": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "wt_in": 1,
+     "wt_out": 3
+    },
+    "isometry_on_weight_le_2": false
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "vectors_checked": 24570,
+    "first_counterexample": {
+     "y": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "wt_in": 1,
+     "wt_out": 3
+    },
+    "isometry_on_weight_le_2": false
+   }
+  },
+  "O1_sampled_random": {
+   "identity": {
+    "trials": 3000,
+    "weight_changes": 0
+   },
+   "c=+1 (Ad P)": {
+    "trials": 3000,
+    "weight_changes": 1226
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "trials": 3000,
+    "weight_changes": 1234
+   }
+  },
+  "O2_summary": {
+   "identity": {
+    "dim_histogram": {
+     "0": 57,
+     "12": 2,
+     "15": 1,
+     "18": 16,
+     "30": 3,
+     "36": 27,
+     "45": 3,
+     "54": 41
+    },
+    "min_lee_histogram_when_enumerable": {
+     "1": 2
+    },
+    "num_enumerated": 2,
+    "num_samples": 150
+   },
+   "c=+1 (Ad P)": {
+    "dim_histogram": {
+     "0": 57,
+     "12": 2,
+     "18": 17,
+     "27": 1,
+     "30": 2,
+     "33": 1,
+     "36": 28,
+     "45": 1,
+     "48": 1,
+     "54": 40
+    },
+    "min_lee_histogram_when_enumerable": {
+     "1": 2
+    },
+    "num_enumerated": 2,
+    "num_samples": 150
+   },
+   "c=-1 (Ad P o tau_-1)": {
+    "dim_histogram": {
+     "0": 57,
+     "12": 2,
+     "18": 17,
+     "27": 1,
+     "30": 2,
+     "33": 1,
+     "36": 28,
+     "42": 1,
+     "48": 1,
+     "54": 40
+    },
+    "min_lee_histogram_when_enumerable": {
+     "1": 2
+    },
+    "num_enumerated": 2,
+    "num_samples": 150
+   }
+  },
+  "O2_paired_differences_when_enumerable": {
+   "c+1_vs_c-1": 0,
+   "c+1_vs_identity": 0,
+   "c-1_vs_identity": 0
+  }
+ }
+}

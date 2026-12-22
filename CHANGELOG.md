@@ -2,6 +2,24 @@
 
 All notable research-record changes, newest first. Earlier phase history is preserved; nothing is deleted.
 
+## [phase-17-lee-gray-audit] — Joshi et al. Gray map and Theorem 15
+### Added
+- `mathematics/proofs/phase17_gray_map_audit.md` (Gray maps θ, φ; isomorphism Ψ to M_3(F_3[u]/u^k); Morita Lemma M; labels).
+- `mathematics/proofs/phase17_theorem15_verification.md` (Theorem 15 REFUTED at n = 1, k = 2, 3; witness; convention robustness).
+- `mathematics/proofs/phase17_outer_twist_lee_metric.md` (outer twist is not a Gray isometry; length-2 sampling inconclusive).
+- `mathematics/proofs/phase17_m3_classification.md` (structural reduction to B-submodules of B^{3n}; n = 1 counts 445 / 5,776; open m = 3, n = 2 gap).
+- `audit/phase17_literature_and_novelty_gate.md`, `audit/phase17_research_decision.md`.
+- Scripts: `computations/python/phase17_gray_model.py`, `phase17_gray_verify.py`, `phase17_theorem15_check.py`, `phase17_theorem15_witness.py`, `phase17_convention_robustness.py`, `phase17_outer_twist.py`.
+- Tests: `computations/tests/test_phase17.py` (18 tests).
+- Results: `results/outer_twist/phase17_gray_verify.json`, `phase17_theorem15_n1.json`, `phase17_theorem15_witness.json`, `phase17_convention_robustness.json`, `phase17_outer_twist.json`.
+
+### Decision
+- THEOREM 15 CORRECTED OR REFUTED: Joshi et al. Theorem 15 is false at n = 1 (k = 2, 3). Only 3/445 (k = 2) and 4/5,776 (k = 3) left ideals satisfy the claimed equality; the explicit k = 2 witness has a·b = 0 and nonzero Gray pairing.
+
+### Notes
+- Outer twist Ad(P) and Ad(P)∘τ_{-1} are not isometries of the Joshi Gray weight (exact, weight-1 counterexample).
+- The Phase 13–15 enumerations are of R_c-submodules (length 2) via Corollary O2; the Phase 17 m = 3 n = 1 counts are a different family.
+
 ## [phase-16-final-report] — session 3 closure
 ### Added
 - `audit/session3_final_report.md` (15-section Session 3 final report; status POTENTIAL NOVELTY NOT ESTABLISHED; decision OPEN - ADDITIONAL MATHEMATICS REQUIRED).

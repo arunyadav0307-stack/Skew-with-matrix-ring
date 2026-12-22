@@ -1,0 +1,126 @@
+{
+ "phase": 17,
+ "task": "Gray-map and twist verification",
+ "F27_size": 27,
+ "k2": {
+  "k": 2,
+  "dim_F3": 18,
+  "G1_psi_rank": 18,
+  "G1_psi_bijective": true,
+  "G2_psi_multiplicative_tests": 3324,
+  "G2_psi_multiplicative_fails": 0,
+  "assoc_random_triples": 3000,
+  "assoc_fails": 0,
+  "G3_theta_rank": 18,
+  "G3_theta_bijective": true,
+  "G3_phi_rank": 18,
+  "G3_phi_bijective": true,
+  "G4_note": "Lee-type weight is defined as Hamming weight of the image; distance preservation holds by F_3-linearity of phi (G3).",
+  "G6_c+1_multiplicative_fails": 0,
+  "G6_c+1_involution_fails": 0,
+  "G6_c+1_tests": 3000,
+  "G6_c-1_multiplicative_fails": 0,
+  "G6_c-1_involution_fails": 0,
+  "G6_c-1_tests": 3000
+ },
+ "k3": {
+  "k": 3,
+  "dim_F3": 27,
+  "G1_psi_rank": 27,
+  "G1_psi_bijective": true,
+  "G2_psi_multiplicative_tests": 3729,
+  "G2_psi_multiplicative_fails": 0,
+  "assoc_random_triples": 3000,
+  "assoc_fails": 0,
+  "G3_theta_rank": 27,
+  "G3_theta_bijective": true,
+  "G3_phi_rank": 27,
+  "G3_phi_bijective": true,
+  "G4_note": "Lee-type weight is defined as Hamming weight of the image; distance preservation holds by F_3-linearity of phi (G3).",
+  "G6_c+1_multiplicative_fails": 0,
+  "G6_c+1_involution_fails": 0,
+  "G6_c+1_tests": 3000,
+  "G6_c-1_multiplicative_fails": 0,
+  "G6_c-1_involution_fails": 0,
+  "G6_c-1_tests": 3000
+ },
+ "phi1_on_d1": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ]
+ ],
+ "theta_k2_on_d6": [
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ]
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "phase": 17,
+ "task": "Theorem 15 smallest counterexample and convention robustness (k=2, n=1)",
+ "witness_search_phi2": {
+  "a_candidates_tested": 10296,
+  "a_with_witness_b_in_ann": 1928,
+  "search_scope": "a: exhaustive over all a with <=2 nonzero F_27 d-blocks; b: restricted to <=2-term combinations of the ann(a) basis (restricted, not exhaustive over ann(a))",
+  "smallest_by_nonzero_d_blocks": {
+   "d_block_weight_a_plus_b": 5,
+   "a_d_coords": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "b_d_coords": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   "pairing_value_F27": [
+    1,
+    0,
+    2
+   ]
+  },
+  "independent_matrix_check": {
+   "a_b_product_zero_via_Psi": true,
+   "phi_a": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "phi_b": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "convention_tally_left_ideals": {
+  "V_paper_phi2": {
+   "left_ideals_satisfying": 3,
+   "total": 445
+  },
+  "V_euclid_phi2": {
+   "left_ideals_satisfying": 2,
+   "total": 445
+  },
+  "V_paper_theta": {
+   "left_ideals_satisfying": 2,
+   "total": 445
+  }
+ }
+}

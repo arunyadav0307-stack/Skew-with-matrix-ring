@@ -1,0 +1,24 @@
+{
+ "phase": 17,
+ "task": "convention robustness of n=1 Theorem 15 test (k=2)",
+ "CONV_plus1_joshi": {
+  "CONV": 1,
+  "psi_multiplicative_fails_of_300": 0,
+  "associativity_fails_of_300": 0,
+  "left_ideals_total": 445,
+  "left_ideals_T15_equal": 3,
+  "left_ideals_phi_Cperp_not_subset_phiC_perp": 442,
+  "pointwise_pairs_tested": 646,
+  "pointwise_pairing_nonzero": 612
+ },
+ "CONV_minus1_opposite": {
+  "CONV": -1,
+  "psi_multiplicative_fails_of_300": 0,
+  "associativity_fails_of_300": 0,
+  "left_ideals_total": 445,
+  "left_ideals_T15_equal": 3,
+  "left_ideals_phi_Cperp_not_subset_phiC_perp": 442,
+  "pointwise_pairs_tested": 609,
+  "pointwise_pairing_nonzero": 569
+ }
+}
