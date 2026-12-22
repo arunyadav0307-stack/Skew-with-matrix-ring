@@ -1,0 +1,402 @@
+{
+  "description": "Phase 8 splitting invariant: defect(N)=dim N - dim(N cap Re^m) - dim(N cap Rf^m)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "cases": [
+    {
+      "p": 3,
+      "k": 2,
+      "c": 1,
+      "m": 2,
+      "n_qudits_F_p": 8,
+      "ring": {
+        "p": 3,
+        "k": 2,
+        "c": 1,
+        "e_idempotent": true,
+        "f_idempotent": true,
+        "e_central": true,
+        "commutative": true,
+        "centre_dim": 4,
+        "nontrivial_central_idempotents": 2,
+        "dim_Re": 2,
+        "dim_Rf": 2,
+        "dim_Re_plus_Rf": 4,
+        "e_in_Re_ok": true,
+        "dim_Ve": 4,
+        "dim_Vf": 4,
+        "Ve_plus_Vf_is_whole": true
+      },
+      "nontrivial_submodules": 527,
+      "nonsplit_submodules": 0,
+      "defect_histogram": {
+        "0": 527
+      },
+      "nonsplit_examples": []
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "c": 2,
+      "m": 2,
+      "n_qudits_F_p": 8,
+      "ring": {
+        "p": 3,
+        "k": 2,
+        "c": 2,
+        "e_idempotent": true,
+        "f_idempotent": true,
+        "e_central": false,
+        "commutative": false,
+        "centre_dim": 1,
+        "nontrivial_central_idempotents": 0,
+        "dim_Re": 2,
+        "dim_Rf": 2,
+        "dim_Re_plus_Rf": 4,
+        "e_in_Re_ok": true,
+        "dim_Ve": 4,
+        "dim_Vf": 4,
+        "Ve_plus_Vf_is_whole": true
+      },
+      "nontrivial_submodules": 959,
+      "nonsplit_submodules": 736,
+      "defect_histogram": {
+        "0": 223,
+        "1": 576,
+        "2": 160
+      },
+      "nonsplit_examples": [
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 1,
+      "m": 1,
+      "n_qudits_F_p": 4,
+      "ring": {
+        "p": 5,
+        "k": 2,
+        "c": 1,
+        "e_idempotent": true,
+        "f_idempotent": true,
+        "e_central": true,
+        "commutative": true,
+        "centre_dim": 4,
+        "nontrivial_central_idempotents": 2,
+        "dim_Re": 2,
+        "dim_Rf": 2,
+        "dim_Re_plus_Rf": 4,
+        "e_in_Re_ok": true,
+        "dim_Ve": 2,
+        "dim_Vf": 2,
+        "Ve_plus_Vf_is_whole": true
+      },
+      "nontrivial_submodules": 7,
+      "nonsplit_submodules": 0,
+      "defect_histogram": {
+        "0": 7
+      },
+      "nonsplit_examples": []
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "c": 4,
+      "m": 1,
+      "n_qudits_F_p": 4,
+      "ring": {
+        "p": 5,
+        "k": 2,
+        "c": 4,
+        "e_idempotent": true,
+        "f_idempotent": true,
+        "e_central": false,
+        "commutative": false,
+        "centre_dim": 1,
+        "nontrivial_central_idempotents": 0,
+        "dim_Re": 2,
+        "dim_Rf": 2,
+        "dim_Re_plus_Rf": 4,
+        "e_in_Re_ok": true,
+        "dim_Ve": 2,
+        "dim_Vf": 2,
+        "Ve_plus_Vf_is_whole": true
+      },
+      "nontrivial_submodules": 15,
+      "nonsplit_submodules": 8,
+      "defect_histogram": {
+        "0": 7,
+        "1": 8
+      },
+      "nonsplit_examples": [
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              1,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              1,
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 1,
+      "m": 1,
+      "n_qudits_F_p": 6,
+      "ring": {
+        "p": 3,
+        "k": 3,
+        "c": 1,
+        "e_idempotent": true,
+        "f_idempotent": true,
+        "e_central": true,
+        "commutative": true,
+        "centre_dim": 6,
+        "nontrivial_central_idempotents": 2,
+        "dim_Re": 3,
+        "dim_Rf": 3,
+        "dim_Re_plus_Rf": 6,
+        "e_in_Re_ok": true,
+        "dim_Ve": 3,
+        "dim_Vf": 3,
+        "Ve_plus_Vf_is_whole": true
+      },
+      "nontrivial_submodules": 14,
+      "nonsplit_submodules": 0,
+      "defect_histogram": {
+        "0": 14
+      },
+      "nonsplit_examples": []
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "c": 2,
+      "m": 1,
+      "n_qudits_F_p": 6,
+      "ring": {
+        "p": 3,
+        "k": 3,
+        "c": 2,
+        "e_idempotent": true,
+        "f_idempotent": true,
+        "e_central": false,
+        "commutative": false,
+        "centre_dim": 3,
+        "nontrivial_central_idempotents": 0,
+        "dim_Re": 3,
+        "dim_Rf": 3,
+        "dim_Re_plus_Rf": 6,
+        "e_in_Re_ok": true,
+        "dim_Ve": 3,
+        "dim_Vf": 3,
+        "Ve_plus_Vf_is_whole": true
+      },
+      "nontrivial_submodules": 26,
+      "nonsplit_submodules": 12,
+      "defect_histogram": {
+        "0": 14,
+        "1": 8,
+        "2": 4
+      },
+      "nonsplit_examples": [
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "dimN": 2,
+          "defect": 1,
+          "basis_rows": [
+            [
+              0,
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "seconds": 91.7
+}

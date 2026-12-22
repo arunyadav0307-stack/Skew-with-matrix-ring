@@ -1,0 +1,103 @@
+{
+  "description": "Phase 8 splitting vs annihilator duality (p=3,k=2)",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6"
+  },
+  "runs": [
+    {
+      "c": 2,
+      "m": 1,
+      "n": 4,
+      "note": "split(N): left pieces Re^m,Rf^m; split(A(N)): right pieces eR^m,fR^m",
+      "total": 11,
+      "split_N": 7,
+      "split_dual_equal": 0,
+      "dual_containing": 3,
+      "hull_dim_hist": {
+        "split=True,hull=2": 1,
+        "split=True,hull=1": 6,
+        "split=False,hull=1": 4
+      },
+      "split_pairs": {
+        "split(N)=True,split(A(N))=True": 7,
+        "split(N)=False,split(A(N))=False": 4
+      },
+      "dual_split_counts": {},
+      "dual_containing_split=True": 3,
+      "seconds": 0.0
+    },
+    {
+      "c": 2,
+      "m": 2,
+      "n": 8,
+      "note": "split(N): left pieces Re^m,Rf^m; split(A(N)): right pieces eR^m,fR^m",
+      "total": 959,
+      "split_N": 223,
+      "split_dual_equal": 0,
+      "dual_containing": 35,
+      "hull_dim_hist": {
+        "split=True,hull=2": 106,
+        "split=True,hull=0": 12,
+        "split=True,hull=1": 80,
+        "split=False,hull=1": 224,
+        "split=False,hull=0": 96,
+        "split=False,hull=2": 400,
+        "split=True,hull=4": 1,
+        "split=True,hull=3": 24,
+        "split=False,hull=3": 16
+      },
+      "split_pairs": {
+        "split(N)=True,split(A(N))=True": 223,
+        "split(N)=False,split(A(N))=False": 736
+      },
+      "dual_split_counts": {},
+      "dual_containing_split=True": 35,
+      "seconds": 67.2
+    },
+    {
+      "c": 1,
+      "m": 1,
+      "n": 4,
+      "note": "split(N): left pieces Re^m,Rf^m; split(A(N)): right pieces eR^m,fR^m",
+      "total": 7,
+      "split_N": 7,
+      "split_dual_equal": 0,
+      "dual_containing": 3,
+      "hull_dim_hist": {
+        "split=True,hull=2": 1,
+        "split=True,hull=1": 4,
+        "split=True,hull=0": 2
+      },
+      "split_pairs": {
+        "split(N)=True,split(A(N))=True": 7
+      },
+      "dual_split_counts": {},
+      "dual_containing_split=True": 3,
+      "seconds": 0.0
+    },
+    {
+      "c": 1,
+      "m": 2,
+      "n": 8,
+      "note": "split(N): left pieces Re^m,Rf^m; split(A(N)): right pieces eR^m,fR^m",
+      "total": 527,
+      "split_N": 527,
+      "split_dual_equal": 0,
+      "dual_containing": 35,
+      "hull_dim_hist": {
+        "split=True,hull=2": 92,
+        "split=True,hull=0": 194,
+        "split=True,hull=1": 224,
+        "split=True,hull=4": 1,
+        "split=True,hull=3": 16
+      },
+      "split_pairs": {
+        "split(N)=True,split(A(N))=True": 527
+      },
+      "dual_split_counts": {},
+      "dual_containing_split=True": 35,
+      "seconds": 21.5
+    }
+  ]
+}
