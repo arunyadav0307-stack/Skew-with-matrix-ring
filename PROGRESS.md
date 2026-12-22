@@ -39,3 +39,9 @@ Last update: 2026-12-21.
 - Step 7 regression: 12 tests pass.
 - Step 8 decision: no manuscript. See `audit/phase_reports/phase_5_session3.md`.
 - Final status for this session: POTENTIAL NOVELTY NOT ESTABLISHED (structure verified; quantum codes computed but not intrinsic and likely overlapping).
+
+## Session 3 — Phase 6 Step 1 (intrinsic duality audit)
+
+- `computations/python/outer_twist_block.py` → `results/outer_twist/block_invariance.json` (exit 0). Symbol min distance is preserved under right multiplication by diagonal units (959/959), not under [[1,z],[0,1]] (1 → 2). Symbol weight is therefore not GL_2(R)-invariant and is not adopted as the intrinsic metric.
+- `computations/python/outer_twist_intrinsic.py` → `results/outer_twist/intrinsic.json` (exit 0). **Correction:** the earlier report of a twisted double-annihilator failure (13/959) was a bug in the annihilator routine (wrong slot). After the fix, A(A(N)) = N for all tested submodules: 11/11 (m=1,c=2), 7/7 (m=1,c=1), 959/959 (m=2,c=2), 527/527 (m=2,c=1). Dual-containing counts m=2: 35 (both c). Computed, not proven; the paper-level argument is needed before use.
+- Homogeneous weight (Honold-type, χ = exp(2πi ε/p)): γ = 1, H1 holds for both c. Not yet verified as a metric on R^m; the Gray map is not started.

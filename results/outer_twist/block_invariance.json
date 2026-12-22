@@ -1,0 +1,139 @@
+{
+  "description": "block (symbol) weight, block-CSS parameters, invariance tests",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6",
+    "p": 3,
+    "k": 2,
+    "m": 2
+  },
+  "I1_sigma_choice": [
+    {
+      "c": 2,
+      "betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 2
+      },
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "dual_containing_nontrivial": 35,
+      "block_params": {
+        "[[8 qupits, K=4, block d=1]]": 18,
+        "[[8 qupits, K=6, block d=1]]": 8,
+        "[[8 qupits, K=2, block d=1]]": 8
+      }
+    },
+    {
+      "c": 2,
+      "betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 2,
+        "1,1": 1
+      },
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "dual_containing_nontrivial": 109,
+      "block_params": {
+        "[[8 qupits, K=4, block d=1]]": 42,
+        "[[8 qupits, K=2, block d=1]]": 40,
+        "[[8 qupits, K=6, block d=1]]": 8
+      }
+    },
+    {
+      "c": 1,
+      "betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 1,
+        "1,1": 1
+      },
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "dual_containing_nontrivial": 35,
+      "block_params": {
+        "[[8 qupits, K=4, block d=1]]": 18,
+        "[[8 qupits, K=2, block d=1]]": 8,
+        "[[8 qupits, K=6, block d=1]]": 8
+      }
+    },
+    {
+      "c": 1,
+      "betas": {
+        "0,0": 1,
+        "0,1": 1,
+        "1,0": 2,
+        "1,1": 2
+      },
+      "gram_symmetric": true,
+      "gram_rank": 8,
+      "dual_containing_nontrivial": 113,
+      "block_params": {
+        "[[8 qupits, K=4, block d=1]]": 42,
+        "[[8 qupits, K=2, block d=1]]": 40,
+        "[[8 qupits, K=6, block d=1]]": 8
+      }
+    }
+  ],
+  "I2_diag_units": {
+    "z": {
+      "submodules_tested": 959,
+      "symbol_min_distance_preserved": 959
+    },
+    "1+u": {
+      "submodules_tested": 959,
+      "symbol_min_distance_preserved": 959
+    }
+  },
+  "I3_GL2_counterexample": {
+    "N_basis_rows": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "symbol_min_distance_N": 1,
+    "g": "[[1, z],[0, 1]] (right multiplication)",
+    "symbol_min_distance_Ng": 2,
+    "note": "N and N g are both left R-submodules, isomorphic as modules, with different symbol min distance"
+  },
+  "seconds": 154.9
+}

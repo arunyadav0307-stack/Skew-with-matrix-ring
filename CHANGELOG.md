@@ -59,3 +59,5 @@ All notable research-record changes, newest first. Earlier phase history is pres
 ### Corrected / superseded
 - Euclidean-coordinate dual scan and constant-term trace form: superseded (kept for the record).
 - Apparent twist effect in one coordinate choice: artefact.
+
+- Session 3: intrinsic annihilator routine corrected (wrong slot); double annihilator now equals N for all tested submodules. Earlier 13/959 result superseded. Block-invariance and intrinsic results added (computed).

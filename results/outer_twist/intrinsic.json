@@ -1,0 +1,106 @@
+{
+  "description": "intrinsic pairing P(x,y)=eps(sum x_j y_j), annihilator duality, homogeneous weight check",
+  "meta": {
+    "python": "3.11.2",
+    "numpy": "2.4.6",
+    "p": 3,
+    "k": 2
+  },
+  "homogeneous_weight": [
+    {
+      "c": 2,
+      "units": 36,
+      "gamma_values": [
+        1.0
+      ],
+      "H1_ok": true,
+      "weight_values": [
+        0.0,
+        0.75,
+        1.0,
+        1.5
+      ]
+    },
+    {
+      "c": 1,
+      "units": 36,
+      "gamma_values": [
+        1.0
+      ],
+      "H1_ok": true,
+      "weight_values": [
+        0.0,
+        0.75,
+        1.0,
+        1.5
+      ]
+    }
+  ],
+  "scans": [
+    {
+      "c": 2,
+      "m": 1,
+      "n": 4,
+      "stats": {
+        "total_nontrivial": 11,
+        "A_is_right_submodule": 11,
+        "dim_A_is_n_minus_dimN": 11,
+        "double_annihilator_is_N": 11,
+        "dual_containing": 3
+      },
+      "block_params": {
+        "[[4 qupits, K=2, block d=1]]": 2
+      }
+    },
+    {
+      "c": 1,
+      "m": 1,
+      "n": 4,
+      "stats": {
+        "total_nontrivial": 7,
+        "A_is_right_submodule": 7,
+        "dim_A_is_n_minus_dimN": 7,
+        "double_annihilator_is_N": 7,
+        "dual_containing": 3
+      },
+      "block_params": {
+        "[[4 qupits, K=2, block d=1]]": 2
+      }
+    },
+    {
+      "c": 2,
+      "m": 2,
+      "n": 8,
+      "stats": {
+        "total_nontrivial": 959,
+        "A_is_right_submodule": 959,
+        "dim_A_is_n_minus_dimN": 959,
+        "double_annihilator_is_N": 959,
+        "dual_containing": 35
+      },
+      "block_params": {
+        "[[8 qupits, K=4, block d=1]]": 18,
+        "[[8 qupits, K=6, block d=1]]": 8,
+        "[[8 qupits, K=2, block d=1]]": 8
+      }
+    },
+    {
+      "c": 1,
+      "m": 2,
+      "n": 8,
+      "stats": {
+        "total_nontrivial": 527,
+        "A_is_right_submodule": 527,
+        "dim_A_is_n_minus_dimN": 527,
+        "double_annihilator_is_N": 527,
+        "dual_containing": 35
+      },
+      "block_params": {
+        "[[8 qupits, K=4, block d=1]]": 18,
+        "[[8 qupits, K=2, block d=1]]": 8,
+        "[[8 qupits, K=6, block d=1]]": 8
+      }
+    }
+  ],
+  "seconds": 152.5
+}
